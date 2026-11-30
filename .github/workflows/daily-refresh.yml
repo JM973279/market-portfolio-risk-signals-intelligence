@@ -192,6 +192,7 @@ jobs:
             if [ "$code" -ne 3 ]; then git checkout -- $restore 2>/dev/null || true; fi
           }
           rebuild "Korea event diagnostics" "reports/event_diagnostics.*" python -m qsignals.diagnose
+          rebuild "signal checks" "reports/signal_checks.md" python -m qsignals.signal_checks
           rebuild "static view" "reports/dashboard.html" python -m qsignals.view
           rebuild "frontend export" "frontend/public/data/operational-markets.json" python -m qsignals.export_frontend
           rebuild "Korea scenarios" "frontend/public/data/korea-scenarios.json" python -m market_engine.scenarios.build_korea_library --market korea

@@ -22,6 +22,7 @@ on:
       - Refresh verified Korea portfolio data
       - Refresh Korea event diagnostics
       - Refresh overnight US prices
+      - Recalculate derived data
     types: [completed]
     branches: [main]
   push:
