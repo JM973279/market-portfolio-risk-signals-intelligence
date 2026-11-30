@@ -1,0 +1,83 @@
+name: Recalculate derived data
+
+# workflow_run is required: commits made with GITHUB_TOKEN do not trigger push workflows.
+on:
+  workflow_run:
+    workflows:
+      - Daily V1 score refresh
+      - Refresh Korea event diagnostics
+      - Refresh overnight US prices
+      - Validate and refresh portfolio analysis
+      - Refresh verified Korea portfolio data
+      - Extend the KRX trading calendar
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/input/**'
+      - 'data/events/**'
+      - 'data/calendar/**'
+      - 'data/preopen/**'
+      - 'qsignals/**'
+      - 'market_engine/scenarios/**'
+      - 'frontend/public/data/global-markets.json'
+      - '.github/workflows/recalculate-derived.yml'
+  schedule:
+    - cron: '23 */4 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: korea-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  recalculate:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+       contains(fromJSON('["success","failure"]'), github.event.workflow_run.conclusion))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Recalculate, verify and publish the latest committed inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Disposable runner checkout only. Rebuild if any input advanced during calculation;
+          # never rebase stale derived outputs onto a newer source-data commit.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            base=$(git rev-parse HEAD)
+            python3 -m qsignals.recalculate
+            python3 -m unittest discover -s tests -t .
+            git add reports frontend/public/data/operational-markets.json \
+              frontend/public/data/korea-preopen.json frontend/public/data/korea-scenarios.json \
+              frontend/public/data/us-scenarios.json frontend/public/data/derived-status.json
+            git fetch origin main
+            if [ "$base" != "$(git rev-parse origin/main)" ]; then
+              echo 'main advanced; recalculating from its latest inputs.'
+              continue
+            fi
+            if git diff --cached --quiet; then
+              echo 'Verified derived outputs already match their inputs.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            git commit -m 'data: recalculate derived outputs from verified inputs'
+            if git push origin HEAD:main; then
+              echo 'Recalculated outputs published; input/output hashes are in derived-status.json.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          done
+          echo '::error::main kept advancing; no stale derived outputs were published.'
+          exit 1
