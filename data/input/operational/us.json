@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "runId": "20261201T155507Z-3c205550",
- "generatedAt": "2026-12-01T15:55:07.858975+00:00",
+ "runId": "20261201T205502Z-9b1f340c",
+ "generatedAt": "2026-12-01T20:55:02.620014+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "us",
@@ -12,16 +12,16 @@
    {
     "name": "SPY",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-01T15:55:37.102400+00:00",
+    "retrievedAt": "2026-12-01T20:55:32.133087+00:00",
     "observationDate": "2026-11-30",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "a196b8cc0cfa1c7a08131fa42e97d2c78fdbc642684981fd94af63959546aba3"
+    "sha256": "c2a089b4d3cb2481fa465a46ada8c352272181dab8d82c105174ef04f1bb33d6"
    },
    {
     "name": "VIX",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-01T15:55:37.459833+00:00",
+    "retrievedAt": "2026-12-01T20:55:32.385172+00:00",
     "observationDate": "2026-11-30",
     "status": "OBSERVED",
     "reason": null,
@@ -30,16 +30,16 @@
    {
     "name": "DBAA",
     "provider": "FRED",
-    "retrievedAt": "2026-12-01T15:55:39.207169+00:00",
-    "observationDate": "2026-11-27",
+    "retrievedAt": "2026-12-01T20:55:34.116559+00:00",
+    "observationDate": "2026-11-30",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "328997ea6893356302a96550785832d2b4970dad216c74f3490b36c989e98b2b"
+    "sha256": "cf87366a13690186dcfde573b778cc4e5faf6c2625d96c8c794d251b544c35f8"
    },
    {
     "name": "DGS10",
     "provider": "FRED",
-    "retrievedAt": "2026-12-01T15:55:40.722460+00:00",
+    "retrievedAt": "2026-12-01T20:55:35.613575+00:00",
     "observationDate": "2026-11-27",
     "status": "OBSERVED",
     "reason": null,
@@ -472,7 +472,7 @@
     "SPY": {
      "overlapDates": 258,
      "scale": 1.0,
-     "maxRelativeDifference": 1.8549738759391617e-07
+     "maxRelativeDifference": 1.8676930013247548e-07
     },
     "VIX": {
      "overlapDates": 260,
@@ -1036,6 +1036,6 @@
   ],
   "availabilityOrigin": "provider-refresh",
   "historicalParity": true,
-  "inferenceAt": "2026-12-01T15:55:41.264184+00:00"
+  "inferenceAt": "2026-12-01T20:55:36.162108+00:00"
  }
 }
