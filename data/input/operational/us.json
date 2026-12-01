@@ -1,27 +1,27 @@
 {
  "schema_version": 1,
- "runId": "20261130T081058Z-da453e18",
- "generatedAt": "2026-11-30T08:10:58.051053+00:00",
+ "runId": "20261201T025458Z-8bd69977",
+ "generatedAt": "2026-12-01T02:54:58.078945+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "us",
  "block": {
-  "status": "DELAYED",
+  "status": "CURRENT",
   "expectedDate": "2026-11-27",
   "series": [
    {
     "name": "SPY",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-11-30T08:11:20.960484+00:00",
+    "retrievedAt": "2026-12-01T02:55:21.522046+00:00",
     "observationDate": "2026-11-27",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "9aef5070720125b856dd3816de5de2b923620f9218f6beee4cb180dc655e3dac"
+    "sha256": "3ef44d300d45fa2983314c57b3f3e9fef30b7ee338fef3e8309d26d9bf36b8c8"
    },
    {
     "name": "VIX",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-11-30T08:11:21.237996+00:00",
+    "retrievedAt": "2026-12-01T02:55:21.827239+00:00",
     "observationDate": "2026-11-27",
     "status": "OBSERVED",
     "reason": null,
@@ -30,20 +30,20 @@
    {
     "name": "DBAA",
     "provider": "FRED",
-    "retrievedAt": "2026-11-30T08:11:23.143902+00:00",
-    "observationDate": "2026-11-24",
+    "retrievedAt": "2026-12-01T02:55:23.650332+00:00",
+    "observationDate": "2026-11-27",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "ac9c7450ac6b435a9021db38cb4dff15d6cfe3325df9e290092e050c6f9ac840"
+    "sha256": "328997ea6893356302a96550785832d2b4970dad216c74f3490b36c989e98b2b"
    },
    {
     "name": "DGS10",
     "provider": "FRED",
-    "retrievedAt": "2026-11-30T08:11:25.504803+00:00",
-    "observationDate": "2026-11-25",
+    "retrievedAt": "2026-12-01T02:55:25.326526+00:00",
+    "observationDate": "2026-11-27",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "2d3864b6cea13e526e71d71d341eaaa07a505d6cc03fb32863a2192a533e41a5"
+    "sha256": "ab94c79e29b1b5ffa054173fef859fe3c8ce1f4bfa8f85486e48f05b584be06f"
    }
   ],
   "history": [
@@ -414,18 +414,41 @@
     "threshold": 1.2923302342686942,
     "price": null,
     "recordType": "OPERATIONAL"
+   },
+   {
+    "date": "2026-11-25",
+    "risk": 0.9712771773338318,
+    "msi": 1.656934204472597,
+    "threshold": 1.2925965610360162,
+    "price": null,
+    "recordType": "OPERATIONAL"
+   },
+   {
+    "date": "2026-11-27",
+    "risk": 0.818591833114624,
+    "msi": 0.9113329061560024,
+    "threshold": 1.292774077236955,
+    "price": null,
+    "recordType": "OPERATIONAL"
    }
   ],
-  "current": null,
-  "lastValid": {
-   "date": "2026-11-24",
-   "risk": 0.9712771773338318,
-   "msi": 1.356069541339628,
-   "threshold": 1.2923302342686942,
+  "current": {
+   "date": "2026-11-27",
+   "risk": 0.818591833114624,
+   "msi": 0.9113329061560024,
+   "threshold": 1.292774077236955,
    "price": null,
    "recordType": "OPERATIONAL"
   },
-  "reason": "최신 필수 원천 관측 미확인. 과거 재현 추론을 현재 점수로 이월하지 않습니다.",
+  "lastValid": {
+   "date": "2026-11-27",
+   "risk": 0.818591833114624,
+   "msi": 0.9113329061560024,
+   "threshold": 1.292774077236955,
+   "price": null,
+   "recordType": "OPERATIONAL"
+  },
+  "reason": null,
   "modelSha256": "90c51c245ebe62b58f804098a7a7045b60fb64ef83da72d4c9a049cf8d5eeb0d",
   "trainingCutoff": "2026-09-16",
   "trainingEvidence": "6317행 prefix scaler 근사 일치; cutoff 추정, 정확한 학습 receipt 미보존",
@@ -456,7 +479,7 @@
     "SPY": {
      "overlapDates": 258,
      "scale": 1.0,
-     "maxRelativeDifference": 1.8692776737213206e-07
+     "maxRelativeDifference": 1.8676930013247548e-07
     },
     "VIX": {
      "overlapDates": 260,
@@ -1002,25 +1025,23 @@
     "date": "2026-11-25",
     "available": [
      "SPY",
-     "VIX"
-    ],
-    "missing": [
+     "VIX",
      "BAA_Treasury_Spread"
-    ]
+    ],
+    "missing": []
    },
    {
     "date": "2026-11-27",
     "available": [
      "SPY",
-     "VIX"
-    ],
-    "missing": [
+     "VIX",
      "BAA_Treasury_Spread"
-    ]
+    ],
+    "missing": []
    }
   ],
   "availabilityOrigin": "provider-refresh",
   "historicalParity": true,
-  "inferenceAt": "2026-11-30T08:11:26.170581+00:00"
+  "inferenceAt": "2026-12-01T02:55:25.992722+00:00"
  }
 }

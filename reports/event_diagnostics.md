@@ -6,14 +6,14 @@
 
 - 점수: `market-portfolio-risk-intelligence` `main` @ `9bedc79`, 2016-09-13 ~ 2026-11-30 (2,503행)
   - `frontend/public/data/global-markets.json` sha256 `21b2b6fab853…`
-  - `frontend/public/data/operational-markets.json` sha256 `82b484de52d6…`
-  - 기록 유형: 점수 없음 1행, walk-forward OOS 2,454행, 동결 모델 운영 추론 1행, 동결 모델 사후 추론 47행 (동결 모델 학습 기준일 2026-09-16)
+  - `frontend/public/data/operational-markets.json` sha256 `c3a869ef1a16…`
+  - 기록 유형: walk-forward OOS 2,454행, 동결 모델 운영 추론 2행, 동결 모델 사후 추론 47행 (동결 모델 학습 기준일 2026-09-16)
   - KOSPI200 가격은 2026-11-30까지만 있습니다.
-  - V1 점수 마지막 관측일: 2026-11-27; 한국 원천 생성: 2026-11-30T08:10:58.051053+00:00
-  - 가격 보충: [Naver Finance KPI200](https://fchart.stock.naver.com/sise.nhn?symbol=KPI200&timeframe=day&count=500&requestType=0), 원응답 sha256 `0173de4fb1aea9886f43f6159a7a3ed5def8448880a272c9f4213aeffdfd1175`
-  - 동결 가격과 겹치는 461일 대조, 최대 절대 차이 0.000000. 가격은 사건 수익률에만 사용하며 점수·MSI는 바꾸지 않았습니다.
-  - 생성 CSV sha256 `33202bda7cbd856e0827d4eeebfc148acd62f8cb1a8a3fe24c9ee40facb56b7e`
-  - 최신성 점검일: 2026-11-30 KST; 6시간 게시 여유를 적용한 기대 거래일 2026-11-27
+  - V1 점수 마지막 관측일: 2026-11-30; 한국 원천 생성: 2026-12-01T02:54:58.078945+00:00
+  - 가격 보충: [Naver Finance KPI200](https://fchart.stock.naver.com/sise.nhn?symbol=KPI200&timeframe=day&count=500&requestType=0), 원응답 sha256 `48598bc31770b07d47612174ecf8125cb2bdf3e25e0d4e98b9faa1740c7aac92`
+  - 동결 가격과 겹치는 460일 대조, 최대 절대 차이 0.000000. 가격은 사건 수익률에만 사용하며 점수·MSI는 바꾸지 않았습니다.
+  - 생성 CSV sha256 `41f45d43b3c0316fee6ced993c4525ea3969918cacb25b6d04e99d92b9a09591`
+  - 최신성 점검일: 2026-12-01 KST; 6시간 게시 여유를 적용한 기대 거래일 2026-11-30
   - KRX 거래일 누락: 0일
 - 이벤트: `data/events/kospi_2026_events.csv` (보도 기준 KOSPI 등락, 사후 정리)
 
