@@ -66,12 +66,14 @@ def execute(task, root):
     subprocess.run([sys.executable, '-m', task.module, *task.args], cwd=root, check=True)
 
 
-def rebuild(root=ROOT, tasks=TASKS, run=execute, force=False):
+def rebuild(root=ROOT, tasks=TASKS, run=execute, force=False, verify=None):
     root = Path(root)
     manifest = root / MANIFEST
     old = json.loads(manifest.read_text()) if manifest.exists() else {}
     records, changed = {}, []
     outputs = {p for task in tasks for p in task.outputs} | {MANIFEST}
+    if verify is not None:
+        outputs.add('reports/calculation_validation.json')
     original = {p: (root / p).read_bytes() if (root / p).exists() else None for p in outputs}
     try:
         for task in tasks:
@@ -89,6 +91,8 @@ def rebuild(root=ROOT, tasks=TASKS, run=execute, force=False):
                 raise ValueError(f'{task.name}: missing output after rebuild')
             records[task.name] = {'inputs': inputs, 'outputs': output_hashes}
             changed.append(task.name)
+        if verify is not None:
+            verify(root)  # failures roll back this batch, even when builders were skipped
         manifest.parent.mkdir(parents=True, exist_ok=True)
         manifest.write_text(json.dumps({'schema_version': 1, 'tasks': records}, indent=2, sort_keys=True) + '\n')
     except BaseException:
@@ -106,8 +110,13 @@ def rebuild(root=ROOT, tasks=TASKS, run=execute, force=False):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--force', action='store_true')
+    parser.add_argument('--validation-out', type=Path, help='Retain an Actions evidence report even on failure')
     args = parser.parse_args(argv)
-    print(json.dumps({'rebuilt': rebuild(force=args.force)}))
+    def verify(root):
+        from qsignals.independent_checks import validate, REPORT
+        result = validate(root, out=args.validation_out)
+        (root / REPORT).write_text(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False) + '\n')
+    print(json.dumps({'rebuilt': rebuild(force=args.force, verify=verify), 'independent_checks': 'passed'}))
 
 
 if __name__ == '__main__':
