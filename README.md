@@ -142,3 +142,24 @@ GitHub Actions는 화~토 09:07 KST에 전체 수집을 실행하고 12:07·16:0
 NaN·무한대·누락된 결과는 통과시키지 않습니다. 연구용 OOS 점수와 사후 재현 추론은 구분합니다.
 이 검사는 모델 추론의 원천부터 재실행, 외부 제공처 값의 진위 검증, 모든 사용자 비중 조합을
 대체하지 않습니다. 원천 저장소/ref, 수집 경로, 점수와 가격의 실제 관측일은 변경하지 않습니다.
+
+### 성공 완료 이메일
+
+Lightsail 실제 배포와 사이트 검증이 모두 성공하면 `email_report` job이 배포한 커밋의
+관측일·시장별 CURRENT/DELAYED 상태·포트폴리오 입력일·독립 검증 결과·사이트/실행 링크를
+이메일로 보고합니다. 변경 없음으로 건너뛴 실행, 실패, 롤백에는 성공 메일을 보내지 않습니다.
+시장 원천이 지연됐어도 배포 검증은 성공할 수 있으므로 본문에 지연 상태와 실제 날짜를 명시합니다.
+메일 발송 실패는 별도 job으로 표시하며 이미 검증한 서비스 배포를 되돌리지 않습니다.
+
+발송에는 서울 리전 SNS `mpri-success-reports`와 기존 GitHub OIDC 배포 역할을 사용합니다.
+AWS 관리자 인증이 유효한 환경에서 한 번 설정합니다(구독 확인 메일이 발송됩니다).
+
+```bash
+AWS_REGION=ap-northeast-2 REPORT_EMAIL='수신주소@example.com' bash infra/aws/setup_success_email.sh
+```
+
+`AWS Notifications` 메일의 **Confirm subscription**을 눌러야 수신이 활성화됩니다.
+설정 스크립트는 해당 topic의 Publish/ListSubscriptionsByTopic 권한만 기존 역할에 추가하며,
+Lightsail 권한과 데이터 수집 설정은 유지합니다. 발신은 AWS Notifications이고 수신 주소를
+저장소에 기록하지 않습니다. 이메일 전달 완료가 아니라 SNS 메시지 접수까지를 Actions에서 확인합니다.
+이메일은 실제 배포 성공마다 발송되며 GitHub의 Actions 재실행도 성공 배포를 다시 수행하면 재발송합니다.
