@@ -162,4 +162,12 @@ AWS_REGION=ap-northeast-2 REPORT_EMAIL='수신주소@example.com' bash infra/aws
 설정 스크립트는 해당 topic의 Publish/ListSubscriptionsByTopic 권한만 기존 역할에 추가하며,
 Lightsail 권한과 데이터 수집 설정은 유지합니다. 발신은 AWS Notifications이고 수신 주소를
 저장소에 기록하지 않습니다. 이메일 전달 완료가 아니라 SNS 메시지 접수까지를 Actions에서 확인합니다.
-이메일은 실제 배포 성공마다 발송되며 GitHub의 Actions 재실행도 성공 배포를 다시 수행하면 재발송합니다.
+이메일은 실제 배포 성공 중 한국시간 하루 최대 1회, AWS UTC 청구월 기준 최대 30건으로 제한합니다.
+
+
+이메일 발송 전 `data/notifications/email-budget.json`에 사용량을 먼저 예약·저장합니다.
+GitHub 저장 실패, 한도 도달, 동일 배포 재실행에는 SNS 발송을 하지 않습니다. SNS 전송이 실패해도
+예약량은 되돌리지 않아 재시도로 한도를 넘기지 않습니다. 새 AWS 저장·집계 서비스를 추가하지 않습니다.
+수신자는 1명만 허용하고, 31일인 달도 30건 이후에는 다음 달까지 메일을 생략합니다.
+이 한도는 이 보고 기능만 관리합니다. SNS 무료 한도는 AWS 계정 전체의 다른 이메일 알림과
+합산되므로, 다른 SNS 사용이나 별도 AWS 서비스의 비용까지 0원으로 보장하는 설정은 아닙니다.
