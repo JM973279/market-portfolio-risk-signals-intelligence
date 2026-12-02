@@ -109,6 +109,19 @@ jobs:
         if: steps.plan.outputs.deploy == 'true'
         run: python3 -m unittest discover -s tests -t .
 
+      - name: Independently verify stored calculations before deployment
+        if: steps.plan.outputs.deploy == 'true'
+        run: python3 -m qsignals.independent_checks --out "$RUNNER_TEMP/calculation-validation.json"
+
+      - name: Retain independent calculation evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: independent-calculation-validation
+          path: ${{ runner.temp }}/calculation-validation.json
+          retention-days: 14
+          if-no-files-found: ignore
+
       - name: Keep only the published snapshots in the images
         if: steps.plan.outputs.deploy == 'true'
         # The API reads only the snapshot current.json points to; older ones stay in git history.

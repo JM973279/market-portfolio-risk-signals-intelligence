@@ -57,3 +57,17 @@ class RecalculateTest(unittest.TestCase):
         rebuild(self.root, self.tasks, self.run_task)
         code.write_text('v2')
         self.assertEqual(rebuild(self.root, self.tasks, self.run_task), ['first', 'second'])
+
+    def test_independent_failure_rolls_back_even_if_builders_are_skipped(self):
+        rebuild(self.root, self.tasks, self.run_task)
+        report = self.root / 'reports/calculation_validation.json'
+        report.parent.mkdir(parents=True)
+        report.write_text('previous successful validation')
+        manifest = (self.root / MANIFEST).read_bytes()
+        def reject(root):
+            report.write_text('incomplete validation')
+            raise ValueError('independent arithmetic mismatch')
+        with self.assertRaisesRegex(ValueError, 'arithmetic mismatch'):
+            rebuild(self.root, self.tasks, self.run_task, verify=reject)
+        self.assertEqual(report.read_text(), 'previous successful validation')
+        self.assertEqual((self.root / MANIFEST).read_bytes(), manifest)
