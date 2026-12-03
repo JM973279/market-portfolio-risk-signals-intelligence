@@ -8,9 +8,9 @@
     "^SOX"
   ],
   "first_date": "2016-01-04",
-  "last_date": "2026-12-01",
-  "rows": 2744,
-  "next_us_session": "2026-12-02",
+  "last_date": "2026-12-02",
+  "rows": 2745,
+  "next_us_session": "2026-12-03",
   "coverage": {
     "EWY": 1.0,
     "^SOX": 1.0
@@ -23,7 +23,7 @@
     "EWY": [],
     "^SOX": []
   },
-  "sha256": "a200de4dd32171996bf91176b017de648500713d0de69cf1a1666af91fc2ce8e",
+  "sha256": "4cf8135bdc66c2172a416d5e8a61cb047ebf85fb6155a76f66966fff15f922d0",
   "use": "overnight overlay experiment and pre-open display only; frozen Risk Score/MSI unchanged",
-  "retrieved_at": "2026-12-02T22:05:25+00:00"
+  "retrieved_at": "2026-12-03T19:50:06+00:00"
 }
