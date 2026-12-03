@@ -6,7 +6,7 @@
   "source_git_ref": "HEAD",
   "source_git_commit": "9bedc79f3dd9b553d3cbb88502e84cae817b9d1d",
   "source_files_modified_locally": false,
-  "imported_at": "2026-12-01T02:55:27+00:00",
+  "imported_at": "2026-12-03T02:04:14+00:00",
   "files": {
     "global_markets": {
       "path": "frontend/public/data/global-markets.json",
@@ -15,46 +15,46 @@
     },
     "operational_markets": {
       "path": "frontend/public/data/operational-markets.json",
-      "bytes": 55477,
-      "sha256": "c3a869ef1a16b9863a77d0afdb1a7f5b3ef53a1dbcd11ed6ae983fcd04ae9892"
+      "bytes": 56433,
+      "sha256": "6ec735c5ed5e5d13cb450f2b306ecdf48e3f834b3ec7a0fc59614c40bd014193"
     }
   },
-  "operational_run_id": "20261201T025458Z-8bd69977",
+  "operational_run_id": "20261203T020344Z-c0ffce4c",
   "operational_model_sha256": "b8524d9dab692434e051011987bc6a86ffbd18c20a0c30ff00b4b30856318247",
   "training_cutoff": "2026-09-16",
-  "korea_generated_at": "2026-12-01T02:54:58.078945+00:00",
-  "korea_expected_date": "2026-11-30",
+  "korea_generated_at": "2026-12-03T02:03:44.345249+00:00",
+  "korea_expected_date": "2026-12-02",
   "korea_source_status": "CURRENT",
-  "rows": 2503,
+  "rows": 2505,
   "record_type_counts": {
     "OOS_WALK_FORWARD": 2454,
     "OPERATIONAL": 2,
-    "RETROSPECTIVE_INFERENCE": 47
+    "RETROSPECTIVE_INFERENCE": 49
   },
   "first_date": "2016-09-13",
-  "last_date": "2026-11-30",
-  "last_risk_date": "2026-11-30",
-  "last_price_date": "2026-11-30",
+  "last_date": "2026-12-02",
+  "last_risk_date": "2026-12-02",
+  "last_price_date": "2026-12-02",
   "missing_sessions": [],
   "price_source": {
     "provider": "Naver Finance",
     "symbol": "KPI200",
     "index_name": "KOSPI200",
     "url": "https://fchart.stock.naver.com/sise.nhn?symbol=KPI200&timeframe=day&count=500&requestType=0",
-    "retrieved_at": "2026-12-01T02:55:27+00:00",
-    "sha256": "48598bc31770b07d47612174ecf8125cb2bdf3e25e0d4e98b9faa1740c7aac92",
-    "first_date": "2024-11-12",
-    "last_date": "2026-11-30",
+    "retrieved_at": "2026-12-03T02:04:14+00:00",
+    "sha256": "df2636b247b3021a6e15b18039c0e3e020658156d364a456299ba3ae279c93ac",
+    "first_date": "2024-11-14",
+    "last_date": "2026-12-02",
     "rows": 499,
     "use": "event-return diagnostics only; frozen Risk Score/MSI inputs unchanged",
-    "frozen_overlap_rows": 460,
+    "frozen_overlap_rows": 458,
     "frozen_max_abs_difference": 0.0
   },
   "calendar_sha256": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
   "refresh": {
     "mode": "provider-refresh",
     "v1_commit": "e939dc358c3bca92fee4c318d4bb297fd80debd3",
-    "generated_at": "2026-12-01T02:54:58.078945+00:00",
+    "generated_at": "2026-12-03T02:03:44.345249+00:00",
     "collection_adapter": {
       "path": "_collection_worker.py",
       "sha256": "dd6e5395d8ed180bc1bacc44a5904558a00fd5c8d111071198e10e17d5790335"
@@ -86,31 +86,31 @@
     },
     "korea": {
       "status": "CURRENT",
-      "expected_date": "2026-11-30",
-      "current_date": "2026-11-30",
-      "last_valid_date": "2026-11-30",
+      "expected_date": "2026-12-02",
+      "current_date": "2026-12-02",
+      "last_valid_date": "2026-12-02",
       "fresh": true,
       "reason": null,
       "series": {
-        "KOSPI200": "2026-11-30",
-        "VKOSPI": "2026-11-30",
-        "Korea_Treasury_3Y": "2026-11-30",
-        "Korea_Corporate_AAminus_3Y": "2026-11-30"
+        "KOSPI200": "2026-12-02",
+        "VKOSPI": "2026-12-02",
+        "Korea_Treasury_3Y": "2026-12-02",
+        "Korea_Corporate_AAminus_3Y": "2026-12-02"
       },
       "imported": true
     },
     "us": {
       "status": "CURRENT",
-      "expected_date": "2026-11-27",
-      "current_date": "2026-11-27",
-      "last_valid_date": "2026-11-27",
+      "expected_date": "2026-12-01",
+      "current_date": "2026-12-01",
+      "last_valid_date": "2026-12-01",
       "fresh": true,
       "reason": null,
       "series": {
-        "SPY": "2026-11-27",
-        "VIX": "2026-11-27",
-        "DBAA": "2026-11-27",
-        "DGS10": "2026-11-27"
+        "SPY": "2026-12-01",
+        "VIX": "2026-12-01",
+        "DBAA": "2026-12-01",
+        "DGS10": "2026-12-01"
       },
       "imported": true,
       "provider_revision": {
@@ -119,7 +119,7 @@
           "SPY": {
             "overlapDates": 258,
             "scale": 1.0,
-            "maxRelativeDifference": 1.8676930013247548e-07
+            "maxRelativeDifference": 1.814972781306942e-07
           },
           "VIX": {
             "overlapDates": 260,
@@ -132,9 +132,9 @@
             "maxRelativeDifference": 2.453531546132943e-16
           }
         },
-        "appendedDates": 38
+        "appendedDates": 40
       }
     }
   },
-  "scores_sha256": "41f45d43b3c0316fee6ced993c4525ea3969918cacb25b6d04e99d92b9a09591"
+  "scores_sha256": "b723a2980ee302d0f5288af73f7182ed0b3609bea7629ce3ce48ac7104e9fa84"
 }
