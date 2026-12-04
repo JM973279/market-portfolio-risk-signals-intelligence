@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
- "runId": "20261203T195023Z-ee042518",
- "generatedAt": "2026-12-03T19:50:23.127285+00:00",
+ "runId": "20261204T005917Z-e141fbe8",
+ "generatedAt": "2026-12-04T00:59:17.573919+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "korea",
  "block": {
-  "status": "DELAYED",
+  "status": "CURRENT",
   "expectedDate": "2026-12-03",
   "series": [
    {
     "name": "KOSPI200",
     "provider": "KRX",
-    "retrievedAt": null,
-    "observationDate": "2026-12-02",
-    "status": "ERROR",
-    "reason": "수집 실패 (TransientProviderError); 인증·네트워크·제공처 응답 확인 필요",
-    "sha256": "6c02a25272de1aa81225e6ed0a44cea711e154e4be4741980405893bfc2c2317"
+    "retrievedAt": "2026-12-04T00:59:25.482007+00:00",
+    "observationDate": "2026-12-03",
+    "status": "OBSERVED",
+    "reason": null,
+    "sha256": "358c294234e7023d58016a66bba654f746f9a23c4b386e6358d508ac36435076"
    },
    {
     "name": "VKOSPI",
     "provider": "KRX",
-    "retrievedAt": null,
-    "observationDate": "2026-12-02",
-    "status": "ERROR",
-    "reason": "수집 실패 (TransientProviderError); 인증·네트워크·제공처 응답 확인 필요",
-    "sha256": "f9b582b81d3e0a95accabfe690d1e08cb3e42c1f793cc78fc4af739b43f932c0"
+    "retrievedAt": "2026-12-04T00:59:33.046147+00:00",
+    "observationDate": "2026-12-03",
+    "status": "OBSERVED",
+    "reason": null,
+    "sha256": "9d3a049a21182a33d30730c05559cf01b70e4b2dfc90c5bff6f96d4207dd39a7"
    },
    {
     "name": "Korea_Treasury_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-03T19:50:43.625848+00:00",
+    "retrievedAt": "2026-12-04T00:59:37.333255+00:00",
     "observationDate": "2026-12-03",
     "status": "OBSERVED",
     "reason": null,
@@ -39,11 +39,11 @@
    {
     "name": "Korea_Corporate_AAminus_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-03T19:50:48.186525+00:00",
-    "observationDate": "2026-12-02",
+    "retrievedAt": "2026-12-04T00:59:41.844490+00:00",
+    "observationDate": "2026-12-03",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "f9476b26133a187922131eb78892e35ed400635187894e4fbe1849d676619b1f"
+    "sha256": "5d0594833015b30cb27653ec17626e632426ef645d6ca77488d51011b6bc6f40"
    }
   ],
   "history": [
@@ -445,7 +445,7 @@
     "msi": 0.3810691156168915,
     "threshold": 1.1126596163203772,
     "price": null,
-    "recordType": "OPERATIONAL"
+    "recordType": "RETROSPECTIVE_INFERENCE"
    },
    {
     "date": "2026-12-02",
@@ -453,19 +453,34 @@
     "msi": 0.2000920887196503,
     "threshold": 1.1123766891095397,
     "price": null,
+    "recordType": "RETROSPECTIVE_INFERENCE"
+   },
+   {
+    "date": "2026-12-03",
+    "risk": 0.06061195954680443,
+    "msi": 0.15359405329874,
+    "threshold": 1.112093761898702,
+    "price": null,
     "recordType": "OPERATIONAL"
    }
   ],
-  "current": null,
-  "lastValid": {
-   "date": "2026-12-02",
-   "risk": 0.1294400542974472,
-   "msi": 0.2000920887196503,
-   "threshold": 1.1123766891095397,
+  "current": {
+   "date": "2026-12-03",
+   "risk": 0.06061195954680443,
+   "msi": 0.15359405329874,
+   "threshold": 1.112093761898702,
    "price": null,
    "recordType": "OPERATIONAL"
   },
-  "reason": "일부 원천 수집 실패. 과거 캐시 재현 결과만 별도 표시합니다.",
+  "lastValid": {
+   "date": "2026-12-03",
+   "risk": 0.06061195954680443,
+   "msi": 0.15359405329874,
+   "threshold": 1.112093761898702,
+   "price": null,
+   "recordType": "OPERATIONAL"
+  },
+  "reason": null,
   "modelSha256": "b8524d9dab692434e051011987bc6a86ffbd18c20a0c30ff00b4b30856318247",
   "trainingCutoff": "2026-09-16",
   "trainingEvidence": "scaler 통계와 labeled 3714행 일치; 실행 시각 미기록",
@@ -489,7 +504,7 @@
    "Credit_252D_ZScore"
   ],
   "inferenceSucceeded": true,
-  "publicationDeadline": "2026-12-02T12:30:00+00:00",
+  "publicationDeadline": "2026-12-03T12:30:00+00:00",
   "availability": [
    {
     "date": "2026-09-07",
@@ -1083,22 +1098,17 @@
    },
    {
     "date": "2026-12-03",
-    "available": [],
-    "missing": [
+    "available": [
      "KOSPI200",
      "VKOSPI",
      "Korea_Treasury_3Y",
      "Korea_Corporate_AAminus_3Y"
-    ]
+    ],
+    "missing": []
    }
   ],
-  "availabilityOrigin": "legacy-cache",
+  "availabilityOrigin": "provider-refresh",
   "historicalParity": true,
-  "inferenceAt": "2026-12-03T02:04:08.129595+00:00"
- },
- "scoreRunId": "20261203T020344Z-c0ffce4c",
- "collectionAdapter": {
-  "path": "_collection_worker.py",
-  "sha256": "dd6e5395d8ed180bc1bacc44a5904558a00fd5c8d111071198e10e17d5790335"
+  "inferenceAt": "2026-12-04T00:59:42.501578+00:00"
  }
 }
