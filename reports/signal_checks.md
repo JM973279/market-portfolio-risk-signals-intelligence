@@ -130,12 +130,13 @@
 
 점수에는 넣지 않습니다. 2016~2025 파일럿에서 FOMC·CPI 직후 세션의 정확도 개선이 확인되지 않았습니다. 미국 발표는 한국 장 마감 뒤에 나오므로 **발표일 다음 KRX 거래일**에 붙여 표시합니다.
 
-### 다음 5거래일 (2026-12-03 이후)
+### 다음 5거래일 (2026-12-04 이후)
 
 | 반영 KRX 거래일 | 미국 발표일 | 유형 | 내용 |
 |---|---|---|---|
 | 2026-12-07 | 2026-12-04 08:30 ET | 미국 고용보고서 | [고용보고서 2026년 11월분](https://www.bls.gov/schedule/news_release/empSit.htm) |
 | 2026-12-10 | 2026-12-09 14:00 ET | FOMC 결정 | [FOMC 12월 회의 결정 (경제전망 포함)](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) |
+| 2026-12-11 | 2026-12-10 08:30 ET | 미국 CPI | [CPI 2026년 11월분](https://www.bls.gov/schedule/news_release/cpi.htm) |
 
 ### 주석 급락일 근처 발표
 
