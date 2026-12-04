@@ -1,54 +1,54 @@
 {
   "schema_version": 2,
   "source_repo": "JM973279/market-portfolio-risk-signals-intelligence",
-  "source_commit": "0e5df68455803d79eb45513a8bdfa791ed23e9be",
+  "source_commit": "6876e798d89f51115d09700da4618cf9c327db46",
   "files": {
     "universe.csv": {
-      "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/universe.csv",
+      "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/universe.csv",
       "source_path": null,
       "sha256": "e6adbdd04f855f21afea48f210e79fcac5c69cf1ee93d65e0de8f51f159827e1",
       "bytes": 1096
     },
     "prices.csv": {
-      "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/prices.csv",
+      "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/prices.csv",
       "source_path": null,
-      "sha256": "2005d9f598b49ee5d42d8718558f704029c8802bc6a23fee84c4c0c656b60255",
-      "bytes": 671860
+      "sha256": "02694f0631d5db04a5fea21eee07f86127d747aaa0de36be54e226950e27fc4a",
+      "bytes": 672065
     },
     "factors.csv": {
-      "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/factors.csv",
+      "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/factors.csv",
       "source_path": null,
-      "sha256": "834f9732f1f092814056fef0521ffe513dcf99e887531468adbc000460522594",
-      "bytes": 49191
+      "sha256": "a14be6517830ec2adfd10a7cffd53bdc6c0d2aa3a7bc02421a01e909504092e4",
+      "bytes": 49209
     },
     "snapshot_meta.json": {
-      "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/snapshot_meta.json",
+      "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/snapshot_meta.json",
       "source_path": null,
-      "sha256": "1b5cd9d42613219b3d4373296d9c0880e24588714ce960344e754601fa77777b",
+      "sha256": "b50b1c4e53584a10d57a93db88eae239befd6c5ff063a2c5c520f6b590182f97",
       "bytes": 542
     },
     "scenarios.json": {
-      "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/scenarios.json",
+      "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/scenarios.json",
       "source_path": null,
-      "sha256": "3c2bb7a39175379f04e5a3e710be8b949eee2146fbf6e69907341e67d88c1f97",
+      "sha256": "166047744b8cdb88d2552a78c21bf000fdb19ee82c47be6cf1d24d459b93060d",
       "bytes": 1315
     }
   },
-  "imported_at": "2026-12-04T03:36:40+00:00",
+  "imported_at": "2026-12-04T10:24:36+00:00",
   "price_basis": "dividend_split_adjusted_close",
   "currency": "KRW",
   "sector_attribution": {
     "status": "unavailable",
     "reason": "과거 벤치마크 섹터 구성·수익률 및 시점별 분류 자료가 연결되지 않았습니다."
   },
-  "snapshot_id": "6dbb23db6e019a5b64e721da0124022723a60ce2",
+  "snapshot_id": "f52d4eb18538c28264948e8981df47531517aa37",
   "collection": {
     "policy": "korea-portfolio-github-actions-v1",
-    "retrieved_at": "2026-12-04T03:36:31+00:00",
+    "retrieved_at": "2026-12-04T10:24:27+00:00",
     "code_repo": "JM973279/market-portfolio-risk-signals-intelligence",
     "code_ref": "main",
-    "code_commit": "0e5df68455803d79eb45513a8bdfa791ed23e9be",
-    "github_run_id": "47260377199",
+    "code_commit": "6876e798d89f51115d09700da4618cf9c327db46",
+    "github_run_id": "47315468120",
     "providers": {
       "prices": "Yahoo Finance adjusted close",
       "volatility": "GitHub Actions V1 raw-history cache + KRX Open API",
@@ -56,11 +56,11 @@
     },
     "calendar_sha256": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
     "normalization": "full adjusted-price vintage; no filling; KRX sessions where Yahoo lacks a listed asset are excluded and listed in excluded_price_sessions",
-    "price_as_of": "2026-12-03",
+    "price_as_of": "2026-12-04",
     "risk_as_of": "2026-12-03",
-    "factor_lag_sessions": 0,
-    "krx_sessions": 2189,
-    "rows": 2158,
+    "factor_lag_sessions": 1,
+    "krx_sessions": 2190,
+    "rows": 2159,
     "assets": 23,
     "excluded_price_sessions": {
       "2018-02-05": [
@@ -623,32 +623,34 @@
       ]
     },
     "missing_factor_dates": {
-      "VKOSPI": [],
+      "VKOSPI": [
+        "2026-12-04"
+      ],
       "KTB10Y": []
     },
     "receipts": {
       "yahoo-adjusted-close.csv": {
-        "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/receipts/yahoo-adjusted-close.csv",
-        "sha256": "5566664c95d579a6417b030199930636281406778b710b36cc9dff1c1f69a2d1",
-        "bytes": 678863
+        "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/receipts/yahoo-adjusted-close.csv",
+        "sha256": "d3a0a60548ddbbaf863a468ace63da5762e5ed90139d56e484671aab47ff0019",
+        "bytes": 679110
       },
       "krx-vkospi.csv": {
-        "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/receipts/krx-vkospi.csv",
+        "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/receipts/krx-vkospi.csv",
         "sha256": "cec6655a6bffb1a8973b564d7dd07f4aa905b25d12e6f5a015c104c4d12432b7",
         "bytes": 36994
       },
       "ecos-ktb10y.csv": {
-        "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/receipts/ecos-ktb10y.csv",
-        "sha256": "7d6dd49d8365672c30832b4e13a4ac9686d4ea6f2cb3c76150de0642a98276b9",
-        "bytes": 37122
+        "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/receipts/ecos-ktb10y.csv",
+        "sha256": "b466d1482e9cd0c90227ed302946c7fe3db6dde46d644958b5c252b699d76faf",
+        "bytes": 37139
       },
       "krx-sessions.csv": {
-        "path": "snapshots/6dbb23db6e019a5b64e721da0124022723a60ce2/receipts/krx-sessions.csv",
-        "sha256": "304da0244dd4ce2aadbb47604e36c43b2f1f0ef144a5e8d0adcc120925d18f1e",
-        "bytes": 24084
+        "path": "snapshots/f52d4eb18538c28264948e8981df47531517aa37/receipts/krx-sessions.csv",
+        "sha256": "6fbb038a3b1cdeb93d1ac320d45d9220249d2442afbe7a34bf140a95a5e75975",
+        "bytes": 24095
       }
     }
   },
   "market": "korea",
-  "price_as_of": "2026-12-03"
+  "price_as_of": "2026-12-04"
 }
