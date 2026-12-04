@@ -8,22 +8,31 @@
  ],
  "source": {
   "path": "data/input/overnight_us.csv",
-  "sha256": "4cf8135bdc66c2172a416d5e8a61cb047ebf85fb6155a76f66966fff15f922d0",
+  "sha256": "6d90eea5299936e4fb25e166492b801652622843174420af5e0265958175fc8c",
   "provider": "Yahoo Finance adjusted close (yfinance auto_adjust=True)",
-  "retrievedAt": "2026-12-03T19:50:06+00:00",
-  "lastUsSession": "2026-12-02",
-  "nextUsSession": "2026-12-03"
+  "retrievedAt": "2026-12-04T10:24:29+00:00",
+  "lastUsSession": "2026-12-03",
+  "nextUsSession": "2026-12-04"
  },
  "latest": {
-  "krxDate": "2026-12-03",
-  "usDate": "2026-12-02",
+  "krxDate": "2026-12-04",
+  "usDate": "2026-12-03",
   "returns": {
-   "EWY": -0.004965,
-   "^SOX": -0.025942
+   "EWY": 0.04646,
+   "^SOX": 0.039005
   },
-  "ewyRange": "-1_1"
+  "ewyRange": "gt_3"
  },
  "history": [
+  {
+   "krxDate": "2026-12-04",
+   "usDate": "2026-12-03",
+   "returns": {
+    "EWY": 0.04646,
+    "^SOX": 0.039005
+   },
+   "ewyRange": "gt_3"
+  },
   {
    "krxDate": "2026-12-03",
    "usDate": "2026-12-02",
@@ -194,15 +203,6 @@
     "^SOX": 0.042071
    },
    "ewyRange": "gt_3"
-  },
-  {
-   "krxDate": "2026-11-06",
-   "usDate": "2026-11-05",
-   "returns": {
-    "EWY": -0.134565,
-    "^SOX": -0.122461
-   },
-   "ewyRange": "le_-3"
   }
  ],
  "context": {
