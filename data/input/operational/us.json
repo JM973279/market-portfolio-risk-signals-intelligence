@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "runId": "20261205T015959Z-f53add63",
- "generatedAt": "2026-12-05T01:59:59.172194+00:00",
+ "runId": "20261205T073028Z-e609f517",
+ "generatedAt": "2026-12-05T07:30:28.918141+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "us",
@@ -12,16 +12,16 @@
    {
     "name": "SPY",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-05T02:00:22.137167+00:00",
+    "retrievedAt": "2026-12-05T07:30:48.399680+00:00",
     "observationDate": "2026-12-03",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "31ef30256d5624254260f5fe8704b40600422b982da257783a7330bed0ff46bb"
+    "sha256": "be5b8f9550fe6673d64643a4094ebdc921d5219da10f1e92abb742fb712232c0"
    },
    {
     "name": "VIX",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-05T02:00:22.501255+00:00",
+    "retrievedAt": "2026-12-05T07:30:48.575942+00:00",
     "observationDate": "2026-12-03",
     "status": "OBSERVED",
     "reason": null,
@@ -30,7 +30,7 @@
    {
     "name": "DBAA",
     "provider": "FRED",
-    "retrievedAt": "2026-12-05T02:00:24.697404+00:00",
+    "retrievedAt": "2026-12-05T07:30:51.745956+00:00",
     "observationDate": "2026-12-03",
     "status": "OBSERVED",
     "reason": null,
@@ -39,7 +39,7 @@
    {
     "name": "DGS10",
     "provider": "FRED",
-    "retrievedAt": "2026-12-05T02:00:26.494464+00:00",
+    "retrievedAt": "2026-12-05T07:30:53.793395+00:00",
     "observationDate": "2026-12-03",
     "status": "OBSERVED",
     "reason": null,
@@ -1073,6 +1073,6 @@
   ],
   "availabilityOrigin": "provider-refresh",
   "historicalParity": true,
-  "inferenceAt": "2026-12-05T02:00:27.176286+00:00"
+  "inferenceAt": "2026-12-05T07:30:54.292886+00:00"
  }
 }
