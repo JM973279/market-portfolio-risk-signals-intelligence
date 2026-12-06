@@ -4,47 +4,47 @@
   "source_commit": "9bedc79f3dd9b553d3cbb88502e84cae817b9d1d",
   "files": {
     "prices.csv": {
-      "path": "snapshots/8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd/prices.csv",
+      "path": "snapshots/cd45333657f568ad5eab5a2c3d2b3a418c14d49f/prices.csv",
       "source_path": null,
-      "sha256": "25351b520052252b24bf85c1750ae7f3a119a3a875c634c5a5b956b967c735ea",
-      "bytes": 1168224
+      "sha256": "9c5e777bd19e3659781931eb82d90d8593f766435b4a33cd5a36d686bd23f54a",
+      "bytes": 1168271
     },
     "factors.csv": {
-      "path": "snapshots/8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd/factors.csv",
+      "path": "snapshots/cd45333657f568ad5eab5a2c3d2b3a418c14d49f/factors.csv",
       "source_path": null,
       "sha256": "f15266b784640e8f4f2fc80aff5852f23ac53c8f8bb61d997481f7abab238a5f",
       "bytes": 76421
     },
     "universe.csv": {
-      "path": "snapshots/8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd/universe.csv",
+      "path": "snapshots/cd45333657f568ad5eab5a2c3d2b3a418c14d49f/universe.csv",
       "source_path": "data/portfolio/universe.csv",
       "sha256": "2c7ada7fd34d2954162d504696045173bb04f41b76a87d7dd59b6ab4dda5cab9",
       "bytes": 1526
     },
     "snapshot_meta.json": {
-      "path": "snapshots/8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd/snapshot_meta.json",
+      "path": "snapshots/cd45333657f568ad5eab5a2c3d2b3a418c14d49f/snapshot_meta.json",
       "source_path": null,
       "sha256": "a3890e5f5baa6cf0d70fff990df7bf33e0cf1415f06e1f5817c699aed905f50a",
       "bytes": 470
     },
     "scenarios.json": {
-      "path": "snapshots/8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd/scenarios.json",
+      "path": "snapshots/cd45333657f568ad5eab5a2c3d2b3a418c14d49f/scenarios.json",
       "source_path": "data/portfolio/scenarios.json",
       "sha256": "c1d072801f93f7691fb4bb6bedee1a7c97ed571ea3673aa84025997e81d2e75c",
       "bytes": 2373
     }
   },
-  "imported_at": "2026-12-06T09:13:14+00:00",
+  "imported_at": "2026-12-06T13:29:59+00:00",
   "price_basis": "dividend_split_adjusted_close",
   "currency": "USD",
   "sector_attribution": {
     "status": "unavailable",
     "reason": "과거 벤치마크 섹터 구성·수익률 및 시점별 분류 자료가 연결되지 않았습니다."
   },
-  "snapshot_id": "8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd",
+  "snapshot_id": "cd45333657f568ad5eab5a2c3d2b3a418c14d49f",
   "collection": {
     "policy": "portfolio-full-provider-vintage-v1",
-    "retrieved_at": "2026-12-06T09:12:54+00:00",
+    "retrieved_at": "2026-12-06T13:29:46+00:00",
     "seed_repo": "tina77302/market-portfolio-risk-intelligence",
     "seed_ref": "main",
     "seed_commit": "9bedc79f3dd9b553d3cbb88502e84cae817b9d1d",
@@ -92,7 +92,7 @@
       },
       "CAT": {
         "compared": 2215,
-        "changed": 2185,
+        "changed": 2177,
         "max_abs_difference": 0.00016972656248981366
       },
       "CVX": {
@@ -107,8 +107,8 @@
       },
       "GOOGL": {
         "compared": 2215,
-        "changed": 2159,
-        "max_abs_difference": 9.289550780522404e-05
+        "changed": 2151,
+        "max_abs_difference": 9.272460937381766e-05
       },
       "HYG": {
         "compared": 2215,
@@ -118,12 +118,12 @@
       "IEF": {
         "compared": 2215,
         "changed": 2215,
-        "max_abs_difference": 0.35451134033202436
+        "max_abs_difference": 0.3545494873046806
       },
       "IWM": {
         "compared": 2215,
         "changed": 2175,
-        "max_abs_difference": 0.00012575683592785936
+        "max_abs_difference": 0.0001347656250061391
       },
       "JNJ": {
         "compared": 2215,
@@ -132,8 +132,8 @@
       },
       "JPM": {
         "compared": 2215,
-        "changed": 2167,
-        "max_abs_difference": 0.00012558593749645297
+        "changed": 2176,
+        "max_abs_difference": 0.00015737304687490905
       },
       "KO": {
         "compared": 2215,
@@ -142,8 +142,8 @@
       },
       "META": {
         "compared": 2215,
-        "changed": 2168,
-        "max_abs_difference": 0.0002618164062369033
+        "changed": 2169,
+        "max_abs_difference": 0.00021035156248672138
       },
       "MSFT": {
         "compared": 2215,
@@ -162,53 +162,53 @@
       },
       "PG": {
         "compared": 2215,
-        "changed": 2175,
-        "max_abs_difference": 0.00010541992187995675
+        "changed": 2164,
+        "max_abs_difference": 0.00011738281250472937
       },
       "QQQ": {
         "compared": 2215,
-        "changed": 2182,
-        "max_abs_difference": 0.00019204101562309006
+        "changed": 2180,
+        "max_abs_difference": 0.00022480468749108695
       },
       "SPY": {
         "compared": 2215,
-        "changed": 2184,
-        "max_abs_difference": 0.00024082031251282388
+        "changed": 2194,
+        "max_abs_difference": 0.00021660156255620677
       },
       "TLT": {
         "compared": 2215,
         "changed": 2215,
-        "max_abs_difference": 0.591093408203136
+        "max_abs_difference": 0.5910476318359486
       },
       "UNH": {
         "compared": 2215,
-        "changed": 2187,
-        "max_abs_difference": 0.00022578125003747118
+        "changed": 2180,
+        "max_abs_difference": 0.00022978515625027285
       },
       "WMT": {
         "compared": 2215,
-        "changed": 2171,
-        "max_abs_difference": 6.983642578006766e-05
+        "changed": 2168,
+        "max_abs_difference": 6.566772461269466e-05
       },
       "XLE": {
         "compared": 2215,
-        "changed": 2165,
+        "changed": 2163,
         "max_abs_difference": 6.104125976236219e-05
       },
       "XLF": {
         "compared": 2215,
-        "changed": 2151,
-        "max_abs_difference": 6.0321044919930955e-05
+        "changed": 2164,
+        "max_abs_difference": 5.941162109479592e-05
       },
       "XLK": {
         "compared": 2215,
-        "changed": 2155,
-        "max_abs_difference": 7.739257812033884e-05
+        "changed": 2149,
+        "max_abs_difference": 7.23266601596606e-05
       },
       "XLV": {
         "compared": 2215,
-        "changed": 2159,
-        "max_abs_difference": 0.00010058593750272848
+        "changed": 2166,
+        "max_abs_difference": 9.322509765752329e-05
       },
       "XOM": {
         "compared": 2215,
@@ -218,17 +218,17 @@
     },
     "receipts": {
       "yahoo-adjusted-close.csv": {
-        "path": "snapshots/8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd/receipts/yahoo-adjusted-close.csv",
-        "sha256": "34af1a0da30833add8eeb52c7d37b6279c67adc156eacbff56fd112fb03376d1",
-        "bytes": 1208999
+        "path": "snapshots/cd45333657f568ad5eab5a2c3d2b3a418c14d49f/receipts/yahoo-adjusted-close.csv",
+        "sha256": "e056d0f694db1550cec0961b90be86ff3f32728e201f4c5fdf8bcb6fd40e4f27",
+        "bytes": 1209046
       },
       "fred-dgs10.csv": {
-        "path": "snapshots/8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd/receipts/fred-dgs10.csv",
+        "path": "snapshots/cd45333657f568ad5eab5a2c3d2b3a418c14d49f/receipts/fred-dgs10.csv",
         "sha256": "91d56455cd4851229f683e27be5a622be9bd991f84df1af5fbb30e89e000a28a",
         "bytes": 36879
       },
       "nyse-sessions.csv": {
-        "path": "snapshots/8dd9e1da6e7f0ff419c8ef1901b80ff2e5ea1dcd/receipts/nyse-sessions.csv",
+        "path": "snapshots/cd45333657f568ad5eab5a2c3d2b3a418c14d49f/receipts/nyse-sessions.csv",
         "sha256": "4bbd2b305f1099aeb72323646da86259ecb4f941a1035a9f2bc237d31f5f6ae8",
         "bytes": 24689
       }
