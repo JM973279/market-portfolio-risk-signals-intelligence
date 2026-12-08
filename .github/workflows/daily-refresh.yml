@@ -15,9 +15,11 @@ name: Daily V1 score refresh
 
 on:
   schedule:
-    # Morning collection is unconditional; noon/afternoon retry when inputs advance.
-    - cron: "7 0 * * 2-6"
-    - cron: "7 3,7 * * 2-6"
+    # Every day, weekends included: Friday's ECOS/FRED inputs often post on Saturday-Monday,
+    # and a Tue-Sat schedule left the score DELAYED until Tuesday 09:07 KST.
+    # Morning collection is unconditional; noon/afternoon retry only when inputs advance.
+    - cron: "7 0 * * *"
+    - cron: "7 3,7 * * *"
   workflow_dispatch:
 
 permissions:
@@ -41,7 +43,7 @@ jobs:
       - name: Check collection readiness
         id: decision
         env:
-          FULL_REFRESH: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '7 0 * * 2-6' }}
+          FULL_REFRESH: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '7 0 * * *' }}
         run: |
           if [ "$FULL_REFRESH" = true ]; then
             echo 'run_refresh=true' >> "$GITHUB_OUTPUT"
