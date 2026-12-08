@@ -8,7 +8,7 @@ M/PRI의 데이터는 GitHub Actions가 수집·검증해 이 저장소 `main`�
 
 | Workflow | 일정 · Schedule (KST) | 하는 일 · What it does |
 | --- | --- | --- |
-| [Daily V1 score refresh](../.github/workflows/daily-refresh.yml) | 화~토 09:07, 12:07 | 동결 V1 모델로 한국·미국 위험 점수 갱신, 화면용 자료 재생성 · V1 risk scores for both markets |
+| [Daily V1 score refresh](../.github/workflows/daily-refresh.yml) | 매일 09:07 (12:07·16:07 재확인) | 동결 V1 모델로 한국·미국 위험 점수 갱신, 화면용 자료 재생성 · V1 risk scores for both markets |
 | [Refresh verified Korea portfolio data](../.github/workflows/refresh-korea-portfolio.yml) | 월~금 11:47, 14:47, 23:47 | 국내 주식·ETF 수정종가(Yahoo), VKOSPI(KRX), 국고채 금리(ECOS) · Korea portfolio data |
 | [Validate and refresh portfolio analysis](../.github/workflows/refresh-portfolio.yml) | 4시간마다 :17 | 미국 ETF 가격, VIX, FRED 금리 · US portfolio data |
 | [Refresh overnight US prices](../.github/workflows/refresh-overnight.yml) | 4시간마다 :47 | 한국 개장 전 참고용 EWY·SOX 가격 · US pre-open reference |
