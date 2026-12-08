@@ -1,49 +1,49 @@
 {
  "schema_version": 1,
- "runId": "20261207T062126Z-8040bd0b",
- "generatedAt": "2026-12-07T06:21:26.984203+00:00",
+ "runId": "20261208T054259Z-2d592aef",
+ "generatedAt": "2026-12-08T05:42:59.960721+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "korea",
  "block": {
   "status": "CURRENT",
-  "expectedDate": "2026-12-04",
+  "expectedDate": "2026-12-07",
   "series": [
    {
     "name": "KOSPI200",
     "provider": "KRX",
-    "retrievedAt": "2026-12-07T06:21:33.357334+00:00",
-    "observationDate": "2026-12-04",
+    "retrievedAt": "2026-12-08T05:43:04.726940+00:00",
+    "observationDate": "2026-12-07",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "e104964716fc1d79052be7929d3539789e012e0a9f0a1f208234e3c8f97ad511"
+    "sha256": "876d45a216465c9c63d471e991e725a216df6a9c85bd28f0871444cd5a391c51"
    },
    {
     "name": "VKOSPI",
     "provider": "KRX",
-    "retrievedAt": "2026-12-07T06:21:37.266472+00:00",
-    "observationDate": "2026-12-04",
+    "retrievedAt": "2026-12-08T05:43:10.039953+00:00",
+    "observationDate": "2026-12-07",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "4fefcb22debc6dc48c5553b3c65a7d06f9f673fb5455ede804132d631236bc30"
+    "sha256": "674e77ebd977db1e4fa13c1e982046801e9b00c4c2f8f8be475a3799ffcd1316"
    },
    {
     "name": "Korea_Treasury_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-07T06:21:41.982450+00:00",
-    "observationDate": "2026-12-04",
+    "retrievedAt": "2026-12-08T05:43:15.064156+00:00",
+    "observationDate": "2026-12-07",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "c8c1083450a9adc7cf654c1fb5e7de57b42c732c0693a4fde689d421c0274c8f"
+    "sha256": "0a9eec801fa367b5a8b8ce06eec8087cb0f3dba0d30d9619a0e1838e4f553dd1"
    },
    {
     "name": "Korea_Corporate_AAminus_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-07T06:21:46.586385+00:00",
-    "observationDate": "2026-12-04",
+    "retrievedAt": "2026-12-08T05:43:19.677890+00:00",
+    "observationDate": "2026-12-07",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "283e7a9f0dc7277b172685520f6b5b9b4fe9dccd31dd817c6a7e09d67ffd2eef"
+    "sha256": "a34bfec9c3ccc94b6843a7bfef9c2e2aa074c84430788aff02bb7abc18619753"
    }
   ],
   "history": [
@@ -469,22 +469,30 @@
     "msi": 0.1573515221622352,
     "threshold": 1.1118108346878646,
     "price": null,
+    "recordType": "RETROSPECTIVE_INFERENCE"
+   },
+   {
+    "date": "2026-12-07",
+    "risk": 0.07584226876497269,
+    "msi": 0.0892906565790301,
+    "threshold": 1.1115279074770268,
+    "price": null,
     "recordType": "OPERATIONAL"
    }
   ],
   "current": {
-   "date": "2026-12-04",
-   "risk": 0.060382384806871414,
-   "msi": 0.1573515221622352,
-   "threshold": 1.1118108346878646,
+   "date": "2026-12-07",
+   "risk": 0.07584226876497269,
+   "msi": 0.0892906565790301,
+   "threshold": 1.1115279074770268,
    "price": null,
    "recordType": "OPERATIONAL"
   },
   "lastValid": {
-   "date": "2026-12-04",
-   "risk": 0.060382384806871414,
-   "msi": 0.1573515221622352,
-   "threshold": 1.1118108346878646,
+   "date": "2026-12-07",
+   "risk": 0.07584226876497269,
+   "msi": 0.0892906565790301,
+   "threshold": 1.1115279074770268,
    "price": null,
    "recordType": "OPERATIONAL"
   },
@@ -512,18 +520,8 @@
    "Credit_252D_ZScore"
   ],
   "inferenceSucceeded": true,
-  "publicationDeadline": "2026-12-04T12:30:00+00:00",
+  "publicationDeadline": "2026-12-07T12:30:00+00:00",
   "availability": [
-   {
-    "date": "2026-09-08",
-    "available": [
-     "KOSPI200",
-     "VKOSPI",
-     "Korea_Treasury_3Y",
-     "Korea_Corporate_AAminus_3Y"
-    ],
-    "missing": []
-   },
    {
     "date": "2026-09-09",
     "available": [
@@ -1113,10 +1111,20 @@
      "Korea_Corporate_AAminus_3Y"
     ],
     "missing": []
+   },
+   {
+    "date": "2026-12-07",
+    "available": [
+     "KOSPI200",
+     "VKOSPI",
+     "Korea_Treasury_3Y",
+     "Korea_Corporate_AAminus_3Y"
+    ],
+    "missing": []
    }
   ],
   "availabilityOrigin": "provider-refresh",
   "historicalParity": true,
-  "inferenceAt": "2026-12-07T06:21:47.665801+00:00"
+  "inferenceAt": "2026-12-08T05:43:20.446247+00:00"
  }
 }
