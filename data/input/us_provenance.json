@@ -6,7 +6,7 @@
   "source_git_ref": "HEAD",
   "source_git_commit": "9bedc79f3dd9b553d3cbb88502e84cae817b9d1d",
   "source_files_modified_locally": false,
-  "imported_at": "2026-12-09T11:01:46+00:00",
+  "imported_at": "2026-12-09T16:27:59+00:00",
   "files": {
     "global_markets": {
       "path": "frontend/public/data/global-markets.json",
@@ -15,11 +15,11 @@
     },
     "operational_markets": {
       "path": "frontend/public/data/operational-markets.json",
-      "bytes": 58303,
-      "sha256": "a93b58944baec82636c92c3429302a99efeef657dc9726bf415c35c325d5f506"
+      "bytes": 58277,
+      "sha256": "3fb68a4f57983350b73bd9685ffbbebdbbef1daea416e61c4df5102349a9647d"
     }
   },
-  "operational_run_id": "20261209T110113Z-273792d5",
+  "operational_run_id": "20261209T162724Z-ce5e0330",
   "operational_model_sha256": "90c51c245ebe62b58f804098a7a7045b60fb64ef83da72d4c9a049cf8d5eeb0d",
   "training_cutoff": "2026-09-16",
   "us_expected_date": "2026-12-08",
@@ -38,7 +38,7 @@
   "refresh": {
     "mode": "provider-refresh",
     "v1_commit": "e939dc358c3bca92fee4c318d4bb297fd80debd3",
-    "generated_at": "2026-12-09T11:01:13.168994+00:00",
+    "generated_at": "2026-12-09T16:27:24.196696+00:00",
     "collection_adapter": {
       "path": "_collection_worker.py",
       "sha256": "dd6e5395d8ed180bc1bacc44a5904558a00fd5c8d111071198e10e17d5790335"
@@ -69,19 +69,19 @@
       }
     },
     "korea": {
-      "status": "CURRENT",
-      "expected_date": "2026-12-08",
-      "current_date": "2026-12-08",
+      "status": "DELAYED",
+      "expected_date": "2026-12-09",
+      "current_date": null,
       "last_valid_date": "2026-12-08",
-      "fresh": true,
-      "reason": null,
+      "fresh": false,
+      "reason": "일부 원천 수집 실패. 과거 캐시 재현 결과만 별도 표시합니다.",
       "series": {
         "KOSPI200": "2026-12-08",
         "VKOSPI": "2026-12-08",
-        "Korea_Treasury_3Y": "2026-12-08",
+        "Korea_Treasury_3Y": "2026-12-09",
         "Korea_Corporate_AAminus_3Y": "2026-12-08"
       },
-      "imported": true
+      "imported": false
     },
     "us": {
       "status": "DELAYED",
@@ -103,7 +103,7 @@
           "SPY": {
             "overlapDates": 258,
             "scale": 1.0,
-            "maxRelativeDifference": 9.295690620081127e-08
+            "maxRelativeDifference": 1.8676930013247548e-07
           },
           "VIX": {
             "overlapDates": 260,
