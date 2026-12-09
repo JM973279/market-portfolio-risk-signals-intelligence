@@ -8,9 +8,9 @@
  ],
  "source": {
   "path": "data/input/overnight_us.csv",
-  "sha256": "cc55673da5d85151dde9fc83c88cf72792e482bc97bb55563adafec7a05849df",
+  "sha256": "bd0018562e1214fa64e36d69adc015a79ed2ba47ab7e6437c91c75bb5260df81",
   "provider": "Yahoo Finance adjusted close (yfinance auto_adjust=True)",
-  "retrievedAt": "2026-12-09T02:09:43+00:00",
+  "retrievedAt": "2026-12-09T07:49:46+00:00",
   "lastUsSession": "2026-12-08",
   "nextUsSession": "2026-12-09"
  },
@@ -19,7 +19,7 @@
   "usDate": "2026-12-08",
   "returns": {
    "EWY": 0.016511,
-   "^SOX": -0.006453
+   "^SOX": -0.006454
   },
   "ewyRange": "1_3"
  },
@@ -29,7 +29,7 @@
    "usDate": "2026-12-08",
    "returns": {
     "EWY": 0.016511,
-    "^SOX": -0.006453
+    "^SOX": -0.006454
    },
    "ewyRange": "1_3"
   },
