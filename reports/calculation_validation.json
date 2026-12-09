@@ -7,8 +7,8 @@
     "data/input/us_provenance.json": "4255895bebb9dc9ed52ed32b6894d1b11439fd8ff12bb75974c94465e17aa053",
     "data/input/operational/korea.json": "09076237180a3bcf99c950f9886220be0e35abdbedcded315c1873f0ccf9cf04",
     "data/input/operational/us.json": "9b7183a77249bb1ff60268de771eb242f0202288db70bc0b7a890546190d8d9a",
-    "data/input/overnight_us.csv": "b507a230332f1a7ba287274ba48792874ff0593331d5bd93c7a5dbe0811ebf13",
-    "data/input/overnight_provenance.json": "e6c124fb8aa7fa50d18444ff925018d801df2840b1d0ba83d5a14e081e99de6b",
+    "data/input/overnight_us.csv": "cc55673da5d85151dde9fc83c88cf72792e482bc97bb55563adafec7a05849df",
+    "data/input/overnight_provenance.json": "89aec3d5c48bb1e1b969162684c9fb248c14f987ec935f191bcd368048d37d14",
     "data/calendar/xkrx_sessions.csv": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
     "data/events/kospi_2026_events.csv": "5af351498657bd103d242acb950fc2afb6d1ad65daf0f0dbc2d4a7a12e0261f1",
     "reports/event_diagnostics.csv": "a6c4e73e2231d9fb2a809ce332859b36a23a77034e7b718a0d85f780c13900af",
@@ -16,7 +16,7 @@
     "frontend/public/data/operational-markets.json": "55d52a559b434b01e612f880ddb84305f714e721642460acbb474eb965603293",
     "frontend/public/data/korea-scenarios.json": "2b67695ce83b8a9c37a51466d733a69ba552e0544cbacbfb57038aabae295247",
     "frontend/public/data/us-scenarios.json": "c0008e13f4aa9535a09e78e4e404d4ad689054bb15e5bd04433f1b2ffde93518",
-    "frontend/public/data/korea-preopen.json": "7e13aa4cfeb156ce131d343ffd316ce57acd3c252ea8fee380b3102c0e9f1032",
+    "frontend/public/data/korea-preopen.json": "6d65921fc475e93db11e9ba2cf53dc5eb20e10a815c93f1545cb7f1831c652b3",
     "market_engine/scenarios/korea_episodes.json": "c26f64421601b5315b5b65c4c5a45ae4a351425a089c3418c4db4a8a4ce74e20",
     "market_engine/scenarios/us_episodes.json": "30e46a475fe11f365040df94e1dfb4839869ead86fa5d301d51f0adafa9f1d25",
     "data/portfolio/current.json": "8c15c8f3c1961ad4250559618ecc2f678526fd38c2b0ed0a7fc9defe807b60d1",
@@ -81,13 +81,13 @@
           "context_sessions": 2279,
           "buckets": 5,
           "latest": {
-            "krxDate": "2026-12-08",
-            "usDate": "2026-12-07",
+            "krxDate": "2026-12-09",
+            "usDate": "2026-12-08",
             "returns": {
-              "EWY": -0.02654,
-              "^SOX": -0.039587
+              "EWY": 0.016511,
+              "^SOX": -0.006453
             },
-            "ewyRange": "-3_-1"
+            "ewyRange": "1_3"
           }
         }
       },
