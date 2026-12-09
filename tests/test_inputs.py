@@ -47,7 +47,7 @@ def write_events(records):
 class EventFileTest(unittest.TestCase):
     def test_bundled_events_are_valid(self):
         events = read_events(EVENTS)
-        self.assertEqual(len(events), 10)
+        self.assertEqual(len(events), 13)
         self.assertTrue(all(e.basis == "post_hoc_news" for e in events))
 
     def test_rejections(self):
@@ -172,7 +172,7 @@ class BundledDataTest(unittest.TestCase):
     def test_every_event_gets_a_known_verdict(self):
         rows = read_scores(SCORES)
         diagnoses = diagnose_all(read_events(EVENTS), rows)
-        self.assertEqual(len(diagnoses), 10)
+        self.assertEqual(len(diagnoses), 13)
         self.assertTrue(all(d.verdict in VERDICTS for d in diagnoses))
 
 
