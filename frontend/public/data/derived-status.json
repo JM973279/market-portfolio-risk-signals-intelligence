@@ -3,11 +3,11 @@
   "tasks": {
     "dashboard": {
       "inputs": {
-        "data/input/korea_scores.csv": "063df6958909e36ae325549192fec192aa936810d9afa5d23af022baf360a659",
-        "data/input/overnight_provenance.json": "2d05d2246ff418096cf8b60109eee054d49eecc90d06415a040e5515c4b1ea0d",
-        "data/input/provenance.json": "e486cf33c523af1d016364057d20d32032dcb356bd8b1d24313b5238d753181e",
-        "data/input/us_provenance.json": "5f4586eba965fc12727dc9eeb92eb0264dde22b4f61ab8f1422e231fcedce2f0",
-        "data/input/us_scores.csv": "877043728f74eaef163b826e1a953207bb2c07022c673c5d4a9203f4c49d2d5c",
+        "data/input/korea_scores.csv": "610009af49e8ffc2bb02a7eab2a5a29d6dc700c3cfacf354da7da7dd033b9c36",
+        "data/input/overnight_provenance.json": "c31218a6255a686967d5def66900d06851c9f7cb12b4c5c2b597ac3c048ba9c4",
+        "data/input/provenance.json": "62b29fcf23b197d57ad573ce76a6ad595caac4ad172a983143ca3e6a461bd188",
+        "data/input/us_provenance.json": "99c73abbc3cb0f60ffd51abaccad834612381a575942a8551e6e71602375c88c",
+        "data/input/us_scores.csv": "168c6b9f5f3840bdfedf961d58f037cbc5e5443d4c228897facbd01cbdc8c41d",
         "market_engine/scenarios/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "market_engine/scenarios/build_korea_library.py": "b5f940c26d2351adbed1ef136995a5f6405c2d0e5d83d4512dfd8b73d2c74cd5",
         "qsignals/__init__.py": "29cbf63acb24f34521efda96438897bb747df5bd0aba6665ee7e5de8e567ba56",
@@ -54,7 +54,7 @@
         "reports/event_diagnostics.csv": "a6c4e73e2231d9fb2a809ce332859b36a23a77034e7b718a0d85f780c13900af"
       },
       "outputs": {
-        "reports/dashboard.html": "aa91abfad6d059ad602d1609db1ad4ce3e91ce145fc9a9e0d218a5d2f11dd6ed"
+        "reports/dashboard.html": "a6deed251904963711f9a217302958c75a2b899df1f4bf83948ba46f88f04ce6"
       }
     },
     "event_diagnostics": {
@@ -62,9 +62,9 @@
         "data/calendar/provenance.json": "7e549a188f207f8dd36b34c93ab969f5d52e7b1a0716cf237cdb85afd71d0ea5",
         "data/calendar/xkrx_sessions.csv": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
         "data/events/kospi_2026_events.csv": "5af351498657bd103d242acb950fc2afb6d1ad65daf0f0dbc2d4a7a12e0261f1",
-        "data/input/korea_scores.csv": "063df6958909e36ae325549192fec192aa936810d9afa5d23af022baf360a659",
-        "data/input/kospi200_naver.xml": "f86c171b3de3050e3d0e7989b6bbb34474653968cac8cfe837241ffbd7a8c04d",
-        "data/input/provenance.json": "e486cf33c523af1d016364057d20d32032dcb356bd8b1d24313b5238d753181e",
+        "data/input/korea_scores.csv": "610009af49e8ffc2bb02a7eab2a5a29d6dc700c3cfacf354da7da7dd033b9c36",
+        "data/input/kospi200_naver.xml": "f1a734fb644e6e20d2a02ddcde520fa3e6465d198d74e4c68b85044910f94355",
+        "data/input/provenance.json": "62b29fcf23b197d57ad573ce76a6ad595caac4ad172a983143ca3e6a461bd188",
         "market_engine/scenarios/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "market_engine/scenarios/build_korea_library.py": "b5f940c26d2351adbed1ef136995a5f6405c2d0e5d83d4512dfd8b73d2c74cd5",
         "qsignals/__init__.py": "29cbf63acb24f34521efda96438897bb747df5bd0aba6665ee7e5de8e567ba56",
@@ -111,13 +111,13 @@
       },
       "outputs": {
         "reports/event_diagnostics.csv": "a6c4e73e2231d9fb2a809ce332859b36a23a77034e7b718a0d85f780c13900af",
-        "reports/event_diagnostics.md": "5b4e3d654ceede75cd66dd613c1e1e874fcd210130a3c0d19a0f31c6c422fbb2"
+        "reports/event_diagnostics.md": "15a9bf2f7103a9e0d8e522cd02669048b41fb85736aef546a4bccef8433d735e"
       }
     },
     "korea_scenarios": {
       "inputs": {
         "frontend/public/data/global-markets.json": "21b2b6fab853da7e078c3194887d2b665717e867b8491ab3ad9e410bcd2d857b",
-        "frontend/public/data/operational-markets.json": "637893c18b967e0be435dbe674e76f0c10e98fbfcf2f9762a80ae50963e026cc",
+        "frontend/public/data/operational-markets.json": "96d4c09c5a7cc0f1d19802a0c6c2ac7d64160468d51f460333c32c7ea7a7fe29",
         "market_engine/scenarios/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "market_engine/scenarios/build_korea_library.py": "b5f940c26d2351adbed1ef136995a5f6405c2d0e5d83d4512dfd8b73d2c74cd5",
         "market_engine/scenarios/korea_episodes.json": "c26f64421601b5315b5b65c4c5a45ae4a351425a089c3418c4db4a8a4ce74e20",
@@ -164,16 +164,16 @@
         "qsignals/watchdog.py": "ceed70a21cd0c9b817b103ce6f0804b6fa3e9426d0c2638bd075df485a457eba"
       },
       "outputs": {
-        "frontend/public/data/korea-scenarios.json": "fb423cb258b9cfc86a6e8c315251ec7c0b4ecd9e9276730e23bae1dc36638cd5"
+        "frontend/public/data/korea-scenarios.json": "ad5c1cbefc32673815ca157dab9d9b55cead98a26b26001aab21f41970d34e88"
       }
     },
     "operational": {
       "inputs": {
-        "data/input/collection_status.json": "885cb923d5f31a748301c074f4880e1b03e819a6887af24829b5581bc5f5896a",
-        "data/input/korea_scores.csv": "063df6958909e36ae325549192fec192aa936810d9afa5d23af022baf360a659",
-        "data/input/operational/korea.json": "c1111d1b685db19a9ffc8d68168e20c099e55639bc398964c53d1c33fc19217f",
-        "data/input/operational/us.json": "b4f284286d166b77af88e0bf74e3704bfc719b463b8bf16eef36c9436ce32589",
-        "data/input/us_scores.csv": "877043728f74eaef163b826e1a953207bb2c07022c673c5d4a9203f4c49d2d5c",
+        "data/input/collection_status.json": "647543a8f2523e61c9ff5fcc5f108453598837ac584f1f8adba1b664859b59c1",
+        "data/input/korea_scores.csv": "610009af49e8ffc2bb02a7eab2a5a29d6dc700c3cfacf354da7da7dd033b9c36",
+        "data/input/operational/korea.json": "28add08576180eae63bba6d057a23a901cfee3bfdd57e563be8e1e9f1af4c07c",
+        "data/input/operational/us.json": "d963623e41fb96b15f0689478061e85f4efe3b9f4474c8d443b5e0727d4d84de",
+        "data/input/us_scores.csv": "168c6b9f5f3840bdfedf961d58f037cbc5e5443d4c228897facbd01cbdc8c41d",
         "market_engine/scenarios/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "market_engine/scenarios/build_korea_library.py": "b5f940c26d2351adbed1ef136995a5f6405c2d0e5d83d4512dfd8b73d2c74cd5",
         "qsignals/__init__.py": "29cbf63acb24f34521efda96438897bb747df5bd0aba6665ee7e5de8e567ba56",
@@ -219,16 +219,16 @@
         "qsignals/watchdog.py": "ceed70a21cd0c9b817b103ce6f0804b6fa3e9426d0c2638bd075df485a457eba"
       },
       "outputs": {
-        "frontend/public/data/operational-markets.json": "637893c18b967e0be435dbe674e76f0c10e98fbfcf2f9762a80ae50963e026cc"
+        "frontend/public/data/operational-markets.json": "96d4c09c5a7cc0f1d19802a0c6c2ac7d64160468d51f460333c32c7ea7a7fe29"
       }
     },
     "preopen": {
       "inputs": {
         "data/calendar/provenance.json": "7e549a188f207f8dd36b34c93ab969f5d52e7b1a0716cf237cdb85afd71d0ea5",
         "data/calendar/xkrx_sessions.csv": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
-        "data/input/korea_scores.csv": "063df6958909e36ae325549192fec192aa936810d9afa5d23af022baf360a659",
-        "data/input/overnight_provenance.json": "2d05d2246ff418096cf8b60109eee054d49eecc90d06415a040e5515c4b1ea0d",
-        "data/input/overnight_us.csv": "d7048e096cce1ede153d1d54c63e6977e1103393fe7f1a046a129ea59878bad2",
+        "data/input/korea_scores.csv": "610009af49e8ffc2bb02a7eab2a5a29d6dc700c3cfacf354da7da7dd033b9c36",
+        "data/input/overnight_provenance.json": "c31218a6255a686967d5def66900d06851c9f7cb12b4c5c2b597ac3c048ba9c4",
+        "data/input/overnight_us.csv": "5cd8d4d0f17f3c14334905b1c38d300606f6376ea34573c36f16b7c76dff14b0",
         "market_engine/scenarios/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "market_engine/scenarios/build_korea_library.py": "b5f940c26d2351adbed1ef136995a5f6405c2d0e5d83d4512dfd8b73d2c74cd5",
         "qsignals/__init__.py": "29cbf63acb24f34521efda96438897bb747df5bd0aba6665ee7e5de8e567ba56",
@@ -274,7 +274,7 @@
         "qsignals/watchdog.py": "ceed70a21cd0c9b817b103ce6f0804b6fa3e9426d0c2638bd075df485a457eba"
       },
       "outputs": {
-        "frontend/public/data/korea-preopen.json": "00e850e92fc442dd506e67371158f780d3f9e1e0010258a60e488600cb1018e7"
+        "frontend/public/data/korea-preopen.json": "4a63f29463e970d42879a9c6eddb619ed4af0a2edbc5c94d92f03cfdddf75589"
       }
     },
     "signal_checks": {
@@ -284,10 +284,10 @@
         "data/events/kospi_2026_events.csv": "5af351498657bd103d242acb950fc2afb6d1ad65daf0f0dbc2d4a7a12e0261f1",
         "data/events/preopen_log.csv": "35d1ab543889ece6523fc2aa1ee4e9e00515e50275de8abb851d9708ed37e826",
         "data/events/scheduled_us_2026.csv": "34208d9e982c48c58e51a44c1e4d68d6f4da5792ab4b06703d040fc6038a9c55",
-        "data/input/korea_scores.csv": "063df6958909e36ae325549192fec192aa936810d9afa5d23af022baf360a659",
-        "data/input/overnight_provenance.json": "2d05d2246ff418096cf8b60109eee054d49eecc90d06415a040e5515c4b1ea0d",
-        "data/input/overnight_us.csv": "d7048e096cce1ede153d1d54c63e6977e1103393fe7f1a046a129ea59878bad2",
-        "data/input/provenance.json": "e486cf33c523af1d016364057d20d32032dcb356bd8b1d24313b5238d753181e",
+        "data/input/korea_scores.csv": "610009af49e8ffc2bb02a7eab2a5a29d6dc700c3cfacf354da7da7dd033b9c36",
+        "data/input/overnight_provenance.json": "c31218a6255a686967d5def66900d06851c9f7cb12b4c5c2b597ac3c048ba9c4",
+        "data/input/overnight_us.csv": "5cd8d4d0f17f3c14334905b1c38d300606f6376ea34573c36f16b7c76dff14b0",
+        "data/input/provenance.json": "62b29fcf23b197d57ad573ce76a6ad595caac4ad172a983143ca3e6a461bd188",
         "market_engine/scenarios/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "market_engine/scenarios/build_korea_library.py": "b5f940c26d2351adbed1ef136995a5f6405c2d0e5d83d4512dfd8b73d2c74cd5",
         "qsignals/__init__.py": "29cbf63acb24f34521efda96438897bb747df5bd0aba6665ee7e5de8e567ba56",
@@ -333,13 +333,13 @@
         "qsignals/watchdog.py": "ceed70a21cd0c9b817b103ce6f0804b6fa3e9426d0c2638bd075df485a457eba"
       },
       "outputs": {
-        "reports/signal_checks.md": "532f9debd5bf68583f18d158cdaffac6e9bf856bbcf5d0ebc0a512edb1370bdf"
+        "reports/signal_checks.md": "8bd0bdca6e0aced035e27a557e7cc86ce8a0eb2fe8aeb90ee1c7b46b150c09f5"
       }
     },
     "us_scenarios": {
       "inputs": {
         "frontend/public/data/global-markets.json": "21b2b6fab853da7e078c3194887d2b665717e867b8491ab3ad9e410bcd2d857b",
-        "frontend/public/data/operational-markets.json": "637893c18b967e0be435dbe674e76f0c10e98fbfcf2f9762a80ae50963e026cc",
+        "frontend/public/data/operational-markets.json": "96d4c09c5a7cc0f1d19802a0c6c2ac7d64160468d51f460333c32c7ea7a7fe29",
         "market_engine/scenarios/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "market_engine/scenarios/build_korea_library.py": "b5f940c26d2351adbed1ef136995a5f6405c2d0e5d83d4512dfd8b73d2c74cd5",
         "market_engine/scenarios/us_episodes.json": "30e46a475fe11f365040df94e1dfb4839869ead86fa5d301d51f0adafa9f1d25",
@@ -386,7 +386,7 @@
         "qsignals/watchdog.py": "ceed70a21cd0c9b817b103ce6f0804b6fa3e9426d0c2638bd075df485a457eba"
       },
       "outputs": {
-        "frontend/public/data/us-scenarios.json": "4c712a50efc207d020ea9b3f46fe3581b813f98786c9b5d2f659834e053209ac"
+        "frontend/public/data/us-scenarios.json": "92ce3a138335cf6b391b30cc7c096c3cea2b2f21ed16d09a5208f697e97a429f"
       }
     }
   }
