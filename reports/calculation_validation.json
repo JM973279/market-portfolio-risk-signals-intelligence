@@ -7,8 +7,8 @@
     "data/input/us_provenance.json": "99c73abbc3cb0f60ffd51abaccad834612381a575942a8551e6e71602375c88c",
     "data/input/operational/korea.json": "28add08576180eae63bba6d057a23a901cfee3bfdd57e563be8e1e9f1af4c07c",
     "data/input/operational/us.json": "d963623e41fb96b15f0689478061e85f4efe3b9f4474c8d443b5e0727d4d84de",
-    "data/input/overnight_us.csv": "5cd8d4d0f17f3c14334905b1c38d300606f6376ea34573c36f16b7c76dff14b0",
-    "data/input/overnight_provenance.json": "c31218a6255a686967d5def66900d06851c9f7cb12b4c5c2b597ac3c048ba9c4",
+    "data/input/overnight_us.csv": "d0ef0f740a40cc7c6b747b353b5f677739dcbf92bfe4c165fb58057c3c11e865",
+    "data/input/overnight_provenance.json": "47d0420c5ad4e83988372122694e05d1b209b38c3d5f33e2b7bae6259f7aa34b",
     "data/calendar/xkrx_sessions.csv": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
     "data/events/kospi_2026_events.csv": "5af351498657bd103d242acb950fc2afb6d1ad65daf0f0dbc2d4a7a12e0261f1",
     "reports/event_diagnostics.csv": "a6c4e73e2231d9fb2a809ce332859b36a23a77034e7b718a0d85f780c13900af",
@@ -16,7 +16,7 @@
     "frontend/public/data/operational-markets.json": "96d4c09c5a7cc0f1d19802a0c6c2ac7d64160468d51f460333c32c7ea7a7fe29",
     "frontend/public/data/korea-scenarios.json": "ad5c1cbefc32673815ca157dab9d9b55cead98a26b26001aab21f41970d34e88",
     "frontend/public/data/us-scenarios.json": "92ce3a138335cf6b391b30cc7c096c3cea2b2f21ed16d09a5208f697e97a429f",
-    "frontend/public/data/korea-preopen.json": "4a63f29463e970d42879a9c6eddb619ed4af0a2edbc5c94d92f03cfdddf75589",
+    "frontend/public/data/korea-preopen.json": "ab2170b39a1a05c6d7361f94a51ade5accfe059a5565c9c8147cb495a1e031dd",
     "market_engine/scenarios/korea_episodes.json": "c26f64421601b5315b5b65c4c5a45ae4a351425a089c3418c4db4a8a4ce74e20",
     "market_engine/scenarios/us_episodes.json": "30e46a475fe11f365040df94e1dfb4839869ead86fa5d301d51f0adafa9f1d25",
     "data/portfolio/current.json": "a5f7620067cab9febd0f358c449681ec79734c597353dd0dafd57c2655fbbf03",
@@ -85,7 +85,7 @@
             "usDate": "2026-12-09",
             "returns": {
               "EWY": 0.02955,
-              "^SOX": 0.032945
+              "^SOX": 0.032944
             },
             "ewyRange": "1_3"
           }
