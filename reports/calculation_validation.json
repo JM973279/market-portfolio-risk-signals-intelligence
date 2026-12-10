@@ -7,8 +7,8 @@
     "data/input/us_provenance.json": "5f4586eba965fc12727dc9eeb92eb0264dde22b4f61ab8f1422e231fcedce2f0",
     "data/input/operational/korea.json": "c1111d1b685db19a9ffc8d68168e20c099e55639bc398964c53d1c33fc19217f",
     "data/input/operational/us.json": "b4f284286d166b77af88e0bf74e3704bfc719b463b8bf16eef36c9436ce32589",
-    "data/input/overnight_us.csv": "9a0be8d425a198a843f03e3b4a23514b7a012aaccb7df7d93d0c32ea676de6e6",
-    "data/input/overnight_provenance.json": "07efc37ea87c6c5cf864cb27dec23ac28f4c4823a0637af951d970e188cc07ef",
+    "data/input/overnight_us.csv": "d7048e096cce1ede153d1d54c63e6977e1103393fe7f1a046a129ea59878bad2",
+    "data/input/overnight_provenance.json": "2d05d2246ff418096cf8b60109eee054d49eecc90d06415a040e5515c4b1ea0d",
     "data/calendar/xkrx_sessions.csv": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
     "data/events/kospi_2026_events.csv": "5af351498657bd103d242acb950fc2afb6d1ad65daf0f0dbc2d4a7a12e0261f1",
     "reports/event_diagnostics.csv": "a6c4e73e2231d9fb2a809ce332859b36a23a77034e7b718a0d85f780c13900af",
@@ -16,15 +16,15 @@
     "frontend/public/data/operational-markets.json": "637893c18b967e0be435dbe674e76f0c10e98fbfcf2f9762a80ae50963e026cc",
     "frontend/public/data/korea-scenarios.json": "fb423cb258b9cfc86a6e8c315251ec7c0b4ecd9e9276730e23bae1dc36638cd5",
     "frontend/public/data/us-scenarios.json": "4c712a50efc207d020ea9b3f46fe3581b813f98786c9b5d2f659834e053209ac",
-    "frontend/public/data/korea-preopen.json": "831d5d84156bed5da72d45002deefae67772cf85cbaf84b4342038c351e84491",
+    "frontend/public/data/korea-preopen.json": "00e850e92fc442dd506e67371158f780d3f9e1e0010258a60e488600cb1018e7",
     "market_engine/scenarios/korea_episodes.json": "c26f64421601b5315b5b65c4c5a45ae4a351425a089c3418c4db4a8a4ce74e20",
     "market_engine/scenarios/us_episodes.json": "30e46a475fe11f365040df94e1dfb4839869ead86fa5d301d51f0adafa9f1d25",
-    "data/portfolio/current.json": "627b1aca503bfe170f9d201cdbba6e1184234c3c8911e3422fe5822595c1b5b5",
-    "data/portfolio/snapshots/43ee56d73cb1d2c5c6718976cb20ac6df22211ea/prices.csv": "1dab94db1165e7f3766693c7deacad0e8466fef3fc677146d5f61adbfa8aeeea",
-    "data/portfolio/snapshots/43ee56d73cb1d2c5c6718976cb20ac6df22211ea/factors.csv": "642d5cdd46d7cd671ba37776527759dca672f35206bc82fb0f8a63e97db50b41",
-    "data/portfolio/snapshots/43ee56d73cb1d2c5c6718976cb20ac6df22211ea/universe.csv": "2c7ada7fd34d2954162d504696045173bb04f41b76a87d7dd59b6ab4dda5cab9",
-    "data/portfolio/snapshots/43ee56d73cb1d2c5c6718976cb20ac6df22211ea/snapshot_meta.json": "db94d11651c67cd9cb284f2c92280baec0cfe3b25ce9aafdf09b3a7a941bcddf",
-    "data/portfolio/snapshots/43ee56d73cb1d2c5c6718976cb20ac6df22211ea/scenarios.json": "c1d072801f93f7691fb4bb6bedee1a7c97ed571ea3673aa84025997e81d2e75c",
+    "data/portfolio/current.json": "a5f7620067cab9febd0f358c449681ec79734c597353dd0dafd57c2655fbbf03",
+    "data/portfolio/snapshots/2228a717854d0db00205e68e8c875c8203dae0a2/prices.csv": "5b3af496ab01d29160e5a66381a20c77abcbb98204224706fb9f2e366d69fdfd",
+    "data/portfolio/snapshots/2228a717854d0db00205e68e8c875c8203dae0a2/factors.csv": "3f7bcaac3459524fce4216426e389274a69a53abc2e277701539ad7a123e7d08",
+    "data/portfolio/snapshots/2228a717854d0db00205e68e8c875c8203dae0a2/universe.csv": "2c7ada7fd34d2954162d504696045173bb04f41b76a87d7dd59b6ab4dda5cab9",
+    "data/portfolio/snapshots/2228a717854d0db00205e68e8c875c8203dae0a2/snapshot_meta.json": "6144c408f0a4bed736f297eaa71680cced863cc7e52114640e35ca1dc81dd589",
+    "data/portfolio/snapshots/2228a717854d0db00205e68e8c875c8203dae0a2/scenarios.json": "c1d072801f93f7691fb4bb6bedee1a7c97ed571ea3673aa84025997e81d2e75c",
     "data/portfolio-kr/current.json": "1b2568300ccbde7adaa533adbb4b8f8df14cfd79ed59351adf8616727d70e2e3",
     "data/portfolio-kr/snapshots/c5b662b347986f5b62913d5b5c79d7569e3120d8/universe.csv": "e6adbdd04f855f21afea48f210e79fcac5c69cf1ee93d65e0de8f51f159827e1",
     "data/portfolio-kr/snapshots/c5b662b347986f5b62913d5b5c79d7569e3120d8/prices.csv": "917342f54da7d92289e4f2e905d33ebf821ac7552d221eb61f8ea8c5ea6e1881",
@@ -81,11 +81,11 @@
           "context_sessions": 2279,
           "buckets": 5,
           "latest": {
-            "krxDate": "2026-12-09",
-            "usDate": "2026-12-08",
+            "krxDate": "2026-12-10",
+            "usDate": "2026-12-09",
             "returns": {
-              "EWY": 0.016511,
-              "^SOX": -0.006454
+              "EWY": 0.02955,
+              "^SOX": 0.032945
             },
             "ewyRange": "1_3"
           }
@@ -116,32 +116,32 @@
             }
           ],
           "price_period": [
-            "2025-12-08",
-            "2026-12-08"
+            "2025-12-09",
+            "2026-12-09"
           ],
           "risk_window": {
-            "start": "2023-12-01",
-            "end": "2026-12-07",
+            "start": "2023-12-04",
+            "end": "2026-12-08",
             "observations": 756
           },
-          "price_as_of": "2026-12-08",
-          "risk_as_of": "2026-12-07",
-          "return": 0.046535197972806586,
-          "max_drawdown": -0.16140811443428715,
-          "volatility": 0.2419562184155346,
+          "price_as_of": "2026-12-09",
+          "risk_as_of": "2026-12-08",
+          "return": 0.0342831842722886,
+          "max_drawdown": -0.16130425668564907,
+          "volatility": 0.24214626920179377,
           "errors": {
             "total_return": 0.0,
             "max_drawdown": 0.0,
             "annualized_volatility": 0.0,
             "pnl": 0.0,
-            "contribution_sum": 6.938893903907228e-18,
-            "risk_share_sum": 1.1102230246251565e-16,
+            "contribution_sum": 5.551115123125783e-17,
+            "risk_share_sum": 0.0,
             "risk_shares": 0.0,
             "stress_pnl_sum": 0.0,
-            "factor_beta_market": 2.220446049250313e-16,
+            "factor_beta_market": 0.0,
             "factor_beta_rate": 0.0,
             "factor_beta_volatility": 0.0,
-            "stress_prediction": 3.637978807091713e-12
+            "stress_prediction": 7.275957614183426e-12
           }
         },
         {
@@ -161,29 +161,29 @@
             }
           ],
           "price_period": [
-            "2025-12-08",
-            "2026-12-08"
+            "2025-12-09",
+            "2026-12-09"
           ],
           "risk_window": {
-            "start": "2023-12-01",
-            "end": "2026-12-07",
+            "start": "2023-12-04",
+            "end": "2026-12-08",
             "observations": 756
           },
-          "price_as_of": "2026-12-08",
-          "risk_as_of": "2026-12-07",
-          "return": 0.042287906814228116,
-          "max_drawdown": -0.09703026480058963,
-          "volatility": 0.13362508407536092,
+          "price_as_of": "2026-12-09",
+          "risk_as_of": "2026-12-08",
+          "return": 0.050362948840382504,
+          "max_drawdown": -0.0969052422246871,
+          "volatility": 0.13335719609539332,
           "errors": {
             "total_return": 0.0,
             "max_drawdown": 0.0,
             "annualized_volatility": 0.0,
             "pnl": 0.0,
-            "contribution_sum": 1.8041124150158794e-16,
-            "risk_share_sum": 0.0,
-            "risk_shares": 0.0,
+            "contribution_sum": 3.469446951953614e-17,
+            "risk_share_sum": 2.220446049250313e-16,
+            "risk_shares": 1.1102230246251565e-16,
             "stress_pnl_sum": 0.0,
-            "factor_beta_market": 1.1102230246251565e-16,
+            "factor_beta_market": 5.551115123125783e-17,
             "factor_beta_rate": 0.0,
             "factor_beta_volatility": 0.0,
             "stress_prediction": 3.637978807091713e-12
