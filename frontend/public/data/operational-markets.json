@@ -1,35 +1,35 @@
 {
  "schema_version": 1,
- "runId": "korea:20261210T180041Z-c6631fb2 + us:20261210T180041Z-c6631fb2",
- "generatedAt": "2026-12-10T18:00:41.446310+00:00",
+ "runId": "korea:20261211T074543Z-4678e19b + us:20261211T074543Z-4678e19b",
+ "generatedAt": "2026-12-11T07:45:43.462827+00:00",
  "mode": "qualitative-signals-import",
  "markets": {
   "korea": {
-   "status": "DELAYED",
+   "status": "CURRENT",
    "expectedDate": "2026-12-10",
    "series": [
     {
      "name": "KOSPI200",
      "provider": "KRX",
-     "retrievedAt": null,
-     "observationDate": "2026-12-09",
-     "status": "ERROR",
-     "reason": "수집 실패 (TransientProviderError); 인증·네트워크·제공처 응답 확인 필요",
-     "sha256": "79fb78d29733bef643056f69fa6999e17acf76e99926a667bc8e6d25cd0debdb"
+     "retrievedAt": "2026-12-11T07:45:49.838353+00:00",
+     "observationDate": "2026-12-10",
+     "status": "OBSERVED",
+     "reason": null,
+     "sha256": "e9013ff97f23d8136409d25c4bc3e6a3dc9f34dea6606cbef0b670aab08d0ae9"
     },
     {
      "name": "VKOSPI",
      "provider": "KRX",
-     "retrievedAt": null,
-     "observationDate": "2026-12-09",
-     "status": "ERROR",
-     "reason": "수집 실패 (TransientProviderError); 인증·네트워크·제공처 응답 확인 필요",
-     "sha256": "f02e8f9d1706766ea6162354bc74896c3f3c1fc3f726138aa80dcb8115332fdb"
+     "retrievedAt": "2026-12-11T07:45:56.812559+00:00",
+     "observationDate": "2026-12-10",
+     "status": "OBSERVED",
+     "reason": null,
+     "sha256": "f832a2bc6163e58dc61cd244dda59ef60c368978d27e706d0bd9a05f78c845d4"
     },
     {
      "name": "Korea_Treasury_3Y",
      "provider": "BOK ECOS",
-     "retrievedAt": "2026-12-10T18:01:01.848985+00:00",
+     "retrievedAt": "2026-12-11T07:46:01.671835+00:00",
      "observationDate": "2026-12-10",
      "status": "OBSERVED",
      "reason": null,
@@ -38,11 +38,11 @@
     {
      "name": "Korea_Corporate_AAminus_3Y",
      "provider": "BOK ECOS",
-     "retrievedAt": "2026-12-10T18:01:05.959622+00:00",
-     "observationDate": "2026-12-09",
+     "retrievedAt": "2026-12-11T07:46:07.220851+00:00",
+     "observationDate": "2026-12-10",
      "status": "OBSERVED",
      "reason": null,
-     "sha256": "87a01d4a1e67b2d4304f6271a183619a107b4433d47d78700c0bee353e77cd94"
+     "sha256": "09e4ef20aad64e896c56797fdf0c00323f0085ea1feb736137f5562b9034f294"
     }
    ],
    "history": [
@@ -492,19 +492,34 @@
      "msi": 0.0807775036326255,
      "threshold": 1.1109620530553503,
      "price": null,
+     "recordType": "RETROSPECTIVE_INFERENCE"
+    },
+    {
+     "date": "2026-12-10",
+     "risk": 0.15357019007205963,
+     "msi": 0.2580666210338591,
+     "threshold": 1.1108286890262928,
+     "price": null,
      "recordType": "OPERATIONAL"
     }
    ],
-   "current": null,
-   "lastValid": {
-    "date": "2026-12-09",
-    "risk": 0.09502088278532028,
-    "msi": 0.0807775036326255,
-    "threshold": 1.1109620530553503,
+   "current": {
+    "date": "2026-12-10",
+    "risk": 0.15357019007205963,
+    "msi": 0.2580666210338591,
+    "threshold": 1.1108286890262928,
     "price": null,
     "recordType": "OPERATIONAL"
    },
-   "reason": "일부 원천 수집 실패. 과거 캐시 재현 결과만 별도 표시합니다.",
+   "lastValid": {
+    "date": "2026-12-10",
+    "risk": 0.15357019007205963,
+    "msi": 0.2580666210338591,
+    "threshold": 1.1108286890262928,
+    "price": null,
+    "recordType": "OPERATIONAL"
+   },
+   "reason": null,
    "modelSha256": "b8524d9dab692434e051011987bc6a86ffbd18c20a0c30ff00b4b30856318247",
    "trainingCutoff": "2026-09-16",
    "trainingEvidence": "scaler 통계와 labeled 3714행 일치; 실행 시각 미기록",
@@ -528,7 +543,7 @@
     "Credit_252D_ZScore"
    ],
    "inferenceSucceeded": true,
-   "publicationDeadline": "2026-12-09T12:30:00+00:00",
+   "publicationDeadline": "2026-12-10T12:30:00+00:00",
    "availability": [
     {
      "date": "2026-09-14",
@@ -1122,46 +1137,46 @@
     },
     {
      "date": "2026-12-10",
-     "available": [],
-     "missing": [
+     "available": [
       "KOSPI200",
       "VKOSPI",
       "Korea_Treasury_3Y",
       "Korea_Corporate_AAminus_3Y"
-     ]
+     ],
+     "missing": []
     }
    ],
-   "availabilityOrigin": "legacy-cache",
+   "availabilityOrigin": "provider-refresh",
    "historicalParity": true,
-   "inferenceAt": "2026-12-10T04:09:33.878733+00:00",
+   "inferenceAt": "2026-12-11T07:46:08.236960+00:00",
    "collectionStatus": {
-    "checkedAt": "2026-12-10T18:00:41.446310+00:00",
-    "status": "DELAYED",
+    "checkedAt": "2026-12-11T07:45:43.462827+00:00",
+    "status": "CURRENT",
     "expectedDate": "2026-12-10",
-    "lastValidDate": "2026-12-09",
+    "lastValidDate": "2026-12-10",
     "series": [
      {
       "name": "KOSPI200",
       "provider": "KRX",
-      "retrievedAt": null,
-      "observationDate": "2026-12-09",
-      "status": "ERROR",
-      "reason": "수집 실패 (TransientProviderError); 인증·네트워크·제공처 응답 확인 필요",
-      "sha256": "79fb78d29733bef643056f69fa6999e17acf76e99926a667bc8e6d25cd0debdb"
+      "retrievedAt": "2026-12-11T07:45:49.838353+00:00",
+      "observationDate": "2026-12-10",
+      "status": "OBSERVED",
+      "reason": null,
+      "sha256": "e9013ff97f23d8136409d25c4bc3e6a3dc9f34dea6606cbef0b670aab08d0ae9"
      },
      {
       "name": "VKOSPI",
       "provider": "KRX",
-      "retrievedAt": null,
-      "observationDate": "2026-12-09",
-      "status": "ERROR",
-      "reason": "수집 실패 (TransientProviderError); 인증·네트워크·제공처 응답 확인 필요",
-      "sha256": "f02e8f9d1706766ea6162354bc74896c3f3c1fc3f726138aa80dcb8115332fdb"
+      "retrievedAt": "2026-12-11T07:45:56.812559+00:00",
+      "observationDate": "2026-12-10",
+      "status": "OBSERVED",
+      "reason": null,
+      "sha256": "f832a2bc6163e58dc61cd244dda59ef60c368978d27e706d0bd9a05f78c845d4"
      },
      {
       "name": "Korea_Treasury_3Y",
       "provider": "BOK ECOS",
-      "retrievedAt": "2026-12-10T18:01:01.848985+00:00",
+      "retrievedAt": "2026-12-11T07:46:01.671835+00:00",
       "observationDate": "2026-12-10",
       "status": "OBSERVED",
       "reason": null,
@@ -1170,38 +1185,34 @@
      {
       "name": "Korea_Corporate_AAminus_3Y",
       "provider": "BOK ECOS",
-      "retrievedAt": "2026-12-10T18:01:05.959622+00:00",
-      "observationDate": "2026-12-09",
+      "retrievedAt": "2026-12-11T07:46:07.220851+00:00",
+      "observationDate": "2026-12-10",
       "status": "OBSERVED",
       "reason": null,
-      "sha256": "87a01d4a1e67b2d4304f6271a183619a107b4433d47d78700c0bee353e77cd94"
+      "sha256": "09e4ef20aad64e896c56797fdf0c00323f0085ea1feb736137f5562b9034f294"
      }
     ],
-    "reason": "일부 원천 수집 실패. 과거 캐시 재현 결과만 별도 표시합니다.",
-    "lateSources": [
-     "KOSPI200",
-     "VKOSPI",
-     "Korea_Corporate_AAminus_3Y"
-    ]
+    "reason": null,
+    "lateSources": []
    }
   },
   "us": {
-   "status": "DELAYED",
+   "status": "CURRENT",
    "expectedDate": "2026-12-09",
    "series": [
     {
      "name": "SPY",
      "provider": "Yahoo Finance",
-     "retrievedAt": "2026-12-10T18:01:07.827401+00:00",
+     "retrievedAt": "2026-12-11T07:46:08.830288+00:00",
      "observationDate": "2026-12-09",
      "status": "OBSERVED",
      "reason": null,
-     "sha256": "b2df2507fb8a0d7ca35768e4babf3c07a18b23347623aea2161c360b6425baae"
+     "sha256": "165c9ff2b378582c12c7dce429444b82f8242eeccbe311e66b415eb5af8425b4"
     },
     {
      "name": "VIX",
      "provider": "Yahoo Finance",
-     "retrievedAt": "2026-12-10T18:01:08.041188+00:00",
+     "retrievedAt": "2026-12-11T07:46:09.039981+00:00",
      "observationDate": "2026-12-09",
      "status": "OBSERVED",
      "reason": null,
@@ -1210,7 +1221,7 @@
     {
      "name": "DBAA",
      "provider": "FRED",
-     "retrievedAt": "2026-12-10T18:01:10.724975+00:00",
+     "retrievedAt": "2026-12-11T07:46:20.639375+00:00",
      "observationDate": "2026-12-09",
      "status": "OBSERVED",
      "reason": null,
@@ -1219,11 +1230,11 @@
     {
      "name": "DGS10",
      "provider": "FRED",
-     "retrievedAt": "2026-12-10T18:01:12.183101+00:00",
-     "observationDate": "2026-12-08",
+     "retrievedAt": "2026-12-11T07:46:32.108571+00:00",
+     "observationDate": "2026-12-09",
      "status": "OBSERVED",
      "reason": null,
-     "sha256": "64c6c18e15cdfb91f78f77c029753cc692abb2d3612109ae4aa6799f9b55fb97"
+     "sha256": "0cafed03a6b83ee6f42416316878850d4964b867c58559803703fe8f4880a052"
     }
    ],
    "history": [
@@ -1666,18 +1677,33 @@
      "threshold": 1.2926452791341454,
      "price": null,
      "recordType": "OPERATIONAL"
+    },
+    {
+     "date": "2026-12-09",
+     "risk": 0.5971105694770813,
+     "msi": 0.4686538231740179,
+     "threshold": 1.292620920085081,
+     "price": null,
+     "recordType": "OPERATIONAL"
     }
    ],
-   "current": null,
-   "lastValid": {
-    "date": "2026-12-08",
-    "risk": 0.6718442440032959,
-    "msi": 0.3055454841431975,
-    "threshold": 1.2926452791341454,
+   "current": {
+    "date": "2026-12-09",
+    "risk": 0.5971105694770813,
+    "msi": 0.4686538231740179,
+    "threshold": 1.292620920085081,
     "price": null,
     "recordType": "OPERATIONAL"
    },
-   "reason": "최신 필수 원천 관측 미확인. 과거 재현 추론을 현재 점수로 이월하지 않습니다.",
+   "lastValid": {
+    "date": "2026-12-09",
+    "risk": 0.5971105694770813,
+    "msi": 0.4686538231740179,
+    "threshold": 1.292620920085081,
+    "price": null,
+    "recordType": "OPERATIONAL"
+   },
+   "reason": null,
    "modelSha256": "90c51c245ebe62b58f804098a7a7045b60fb64ef83da72d4c9a049cf8d5eeb0d",
    "trainingCutoff": "2026-09-16",
    "trainingEvidence": "6317행 prefix scaler 근사 일치; cutoff 추정, 정확한 학습 receipt 미보존",
@@ -1708,7 +1734,7 @@
      "SPY": {
       "overlapDates": 258,
       "scale": 1.0,
-      "maxRelativeDifference": 1.8676930013247548e-07
+      "maxRelativeDifference": 1.8692776737213206e-07
      },
      "VIX": {
       "overlapDates": 260,
@@ -2262,35 +2288,34 @@
      "date": "2026-12-09",
      "available": [
       "SPY",
-      "VIX"
-     ],
-     "missing": [
+      "VIX",
       "BAA_Treasury_Spread"
-     ]
+     ],
+     "missing": []
     }
    ],
    "availabilityOrigin": "provider-refresh",
    "historicalParity": true,
-   "inferenceAt": "2026-12-10T18:01:12.858806+00:00",
+   "inferenceAt": "2026-12-11T07:46:32.781589+00:00",
    "collectionStatus": {
-    "checkedAt": "2026-12-10T18:00:41.446310+00:00",
-    "status": "DELAYED",
+    "checkedAt": "2026-12-11T07:45:43.462827+00:00",
+    "status": "CURRENT",
     "expectedDate": "2026-12-09",
-    "lastValidDate": "2026-12-08",
+    "lastValidDate": "2026-12-09",
     "series": [
      {
       "name": "SPY",
       "provider": "Yahoo Finance",
-      "retrievedAt": "2026-12-10T18:01:07.827401+00:00",
+      "retrievedAt": "2026-12-11T07:46:08.830288+00:00",
       "observationDate": "2026-12-09",
       "status": "OBSERVED",
       "reason": null,
-      "sha256": "b2df2507fb8a0d7ca35768e4babf3c07a18b23347623aea2161c360b6425baae"
+      "sha256": "165c9ff2b378582c12c7dce429444b82f8242eeccbe311e66b415eb5af8425b4"
      },
      {
       "name": "VIX",
       "provider": "Yahoo Finance",
-      "retrievedAt": "2026-12-10T18:01:08.041188+00:00",
+      "retrievedAt": "2026-12-11T07:46:09.039981+00:00",
       "observationDate": "2026-12-09",
       "status": "OBSERVED",
       "reason": null,
@@ -2299,7 +2324,7 @@
      {
       "name": "DBAA",
       "provider": "FRED",
-      "retrievedAt": "2026-12-10T18:01:10.724975+00:00",
+      "retrievedAt": "2026-12-11T07:46:20.639375+00:00",
       "observationDate": "2026-12-09",
       "status": "OBSERVED",
       "reason": null,
@@ -2308,17 +2333,15 @@
      {
       "name": "DGS10",
       "provider": "FRED",
-      "retrievedAt": "2026-12-10T18:01:12.183101+00:00",
-      "observationDate": "2026-12-08",
+      "retrievedAt": "2026-12-11T07:46:32.108571+00:00",
+      "observationDate": "2026-12-09",
       "status": "OBSERVED",
       "reason": null,
-      "sha256": "64c6c18e15cdfb91f78f77c029753cc692abb2d3612109ae4aa6799f9b55fb97"
+      "sha256": "0cafed03a6b83ee6f42416316878850d4964b867c58559803703fe8f4880a052"
      }
     ],
-    "reason": "최신 필수 원천 관측 미확인. 과거 재현 추론을 현재 점수로 이월하지 않습니다.",
-    "lateSources": [
-     "DGS10"
-    ]
+    "reason": null,
+    "lateSources": []
    }
   }
  },
