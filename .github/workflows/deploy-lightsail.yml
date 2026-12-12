@@ -65,6 +65,11 @@ jobs:
       (github.event_name != 'workflow_run' || contains(fromJSON('["success","failure"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    outputs:
+      report_ready: ${{ steps.plan.outputs.deploy == 'true' && steps.live.outcome == 'success' }}
+      deployed_commit: ${{ steps.plan.outputs.head }}
+      deployed_version: ${{ steps.deploy.outputs.version }}
+      site_url: ${{ steps.plan.outputs.url }}
     permissions:
       contents: read
       id-token: write
@@ -213,3 +218,62 @@ jobs:
               fi
             done
           done
+
+  email_report:
+    # Skipped deployments, failed checks and rollbacks never send a success report.
+    needs: deploy
+    if: needs.deploy.result == 'success' && needs.deploy.outputs.report_ready == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Report the deployed commit, never a main branch that may have advanced.
+          ref: ${{ needs.deploy.outputs.deployed_commit }}
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - name: Verify inputs and prepare completion email
+        env:
+          SITE_URL: ${{ needs.deploy.outputs.site_url }}
+          DEPLOYED_COMMIT: ${{ needs.deploy.outputs.deployed_commit }}
+          DEPLOYED_VERSION: ${{ needs.deploy.outputs.deployed_version }}
+        run: |
+          set -euo pipefail
+          python3 -m qsignals.independent_checks --out "$RUNNER_TEMP/report-validation.json"
+          python3 -m qsignals.success_report \
+            --validation "$RUNNER_TEMP/report-validation.json" \
+            --site-url "$SITE_URL" --commit "$DEPLOYED_COMMIT" --version "$DEPLOYED_VERSION" \
+            --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --out "$RUNNER_TEMP/success-email.txt"
+      - name: Send verified completion report by SNS email
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOYED_VERSION: ${{ needs.deploy.outputs.deployed_version }}
+        run: |
+          set -euo pipefail
+          account=$(aws sts get-caller-identity --query Account --output text)
+          topic="arn:aws:sns:$AWS_REGION:$account:mpri-success-reports"
+          aws sns list-subscriptions-by-topic --topic-arn "$topic" --output json > "$RUNNER_TEMP/subscriptions.json"
+          count=$(jq '[.Subscriptions[] | select((.Protocol == "email" or .Protocol == "email-json") and .SubscriptionArn != "PendingConfirmation")] | length' "$RUNNER_TEMP/subscriptions.json")
+          if [ "$count" -eq 0 ]; then
+            echo '::error::No confirmed email subscriber. Run setup_success_email.sh and confirm the AWS email.'
+            exit 1
+          fi
+          if [ "$count" -ne 1 ]; then
+            echo '::error::Expected one report recipient; refusing unbudgeted fan-out.'
+            exit 1
+          fi
+          python3 -m qsignals.email_budget --deployment-id "$SERVICE:$DEPLOYED_VERSION" \
+            --recipients "$count" > "$RUNNER_TEMP/email-allowance.json"
+          if [ "$(jq -r '.send' "$RUNNER_TEMP/email-allowance.json")" != true ]; then
+            cat "$RUNNER_TEMP/email-allowance.json"
+            exit 0
+          fi
+          aws sns publish --topic-arn "$topic" --subject '[M/PRI] 자동 검증·배포 완료' \
+            --message "file://$RUNNER_TEMP/success-email.txt" --query MessageId --output text
+          echo 'SNS accepted the completion email for confirmed subscribers.' >> "$GITHUB_STEP_SUMMARY"
