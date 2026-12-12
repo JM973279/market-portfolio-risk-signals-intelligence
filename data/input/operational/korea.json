@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "runId": "20261211T145141Z-7a8a6188",
- "generatedAt": "2026-12-11T14:51:41.430087+00:00",
+ "runId": "20261212T015032Z-1d9fc553",
+ "generatedAt": "2026-12-12T01:50:32.232649+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "korea",
@@ -15,7 +15,7 @@
     "retrievedAt": null,
     "observationDate": "2026-12-10",
     "status": "ERROR",
-    "reason": "수집 실패 (TransientProviderError); 인증·네트워크·제공처 응답 확인 필요",
+    "reason": "수집 실패 (ReadTimeout); 인증·네트워크·제공처 응답 확인 필요",
     "sha256": "23c3f8747db826b164d0a889e018a1dd60280b667effbfbad0d569cf6528371a"
    },
    {
@@ -24,13 +24,13 @@
     "retrievedAt": null,
     "observationDate": "2026-12-10",
     "status": "ERROR",
-    "reason": "수집 실패 (TransientProviderError); 인증·네트워크·제공처 응답 확인 필요",
+    "reason": "수집 실패 (ReadTimeout); 인증·네트워크·제공처 응답 확인 필요",
     "sha256": "dbc0b9501740bdd0b9721b9d418674fff8caa7bbafceb275bfbc69759defa99c"
    },
    {
     "name": "Korea_Treasury_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-11T14:52:03.135856+00:00",
+    "retrievedAt": "2026-12-12T01:53:17.038205+00:00",
     "observationDate": "2026-12-11",
     "status": "OBSERVED",
     "reason": null,
@@ -39,7 +39,7 @@
    {
     "name": "Korea_Corporate_AAminus_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-11T14:52:09.742873+00:00",
+    "retrievedAt": "2026-12-12T01:53:22.645458+00:00",
     "observationDate": "2026-12-10",
     "status": "OBSERVED",
     "reason": null,
