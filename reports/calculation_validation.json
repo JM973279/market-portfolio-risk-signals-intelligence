@@ -7,8 +7,8 @@
     "data/input/us_provenance.json": "affd2dc5366168623aae58fb877448b2d538c3e4720990a3546ed0862c68aba4",
     "data/input/operational/korea.json": "fe8024e33f030d7b0f28341f26a01b35d2cc3d15ba2d03ef27b8e82c128c3387",
     "data/input/operational/us.json": "2a92c9cd245e79ade12a8359317ad75d419a417b42e633e5adb4410ecd2a2315",
-    "data/input/overnight_us.csv": "107e1d002e1f8c8b52346b455938966662401fe8d6834998b8d63bc592bcd6be",
-    "data/input/overnight_provenance.json": "463db453bad995c402896e8a8a2fbf413cbfe8f56e342edc0625628c9fd7100b",
+    "data/input/overnight_us.csv": "97c8c04ffd42bc8d902e04a83927c58ffd575c283ae054b5c841313864266902",
+    "data/input/overnight_provenance.json": "9586a8126cdb6321ae5de3677fb072376de827b5c10ed160b4f2a5a6f1932394",
     "data/calendar/xkrx_sessions.csv": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
     "data/events/kospi_2026_events.csv": "5af351498657bd103d242acb950fc2afb6d1ad65daf0f0dbc2d4a7a12e0261f1",
     "reports/event_diagnostics.csv": "a6c4e73e2231d9fb2a809ce332859b36a23a77034e7b718a0d85f780c13900af",
@@ -16,15 +16,15 @@
     "frontend/public/data/operational-markets.json": "c72d7fb598c0a37eb9b8212d5e29833a3de11e8000564f697c19c2c1fa7a7e64",
     "frontend/public/data/korea-scenarios.json": "d699cc33b44ba7b75b56e8b69e0ee6f85c0807554372ebf34d678fa4930cefbb",
     "frontend/public/data/us-scenarios.json": "c227b55cd889614f109df31a3f99561754f967e159e2b6c282f3cc31b69c09a8",
-    "frontend/public/data/korea-preopen.json": "84a700f77a39c8a6115bfc5adfe2499b39d820e2d43311a3d9eaf61ec7e7b72a",
+    "frontend/public/data/korea-preopen.json": "05e919a7a3675a0e8972c1dac2aa54d10e1ee3a7560cd597e77b8ab64273fce8",
     "market_engine/scenarios/korea_episodes.json": "c26f64421601b5315b5b65c4c5a45ae4a351425a089c3418c4db4a8a4ce74e20",
     "market_engine/scenarios/us_episodes.json": "30e46a475fe11f365040df94e1dfb4839869ead86fa5d301d51f0adafa9f1d25",
-    "data/portfolio/current.json": "c346d2ce56bdd789b596b50eb751b2131918b690a7ce868d93b9f927e60a4bcf",
-    "data/portfolio/snapshots/edcf4ac01f94084fb3c9ec54bf83aeda1e5c6272/prices.csv": "d35aa8f4ac2ad443eaae8662ec704e62fd6885a15933fc3a30aea064b84e5397",
-    "data/portfolio/snapshots/edcf4ac01f94084fb3c9ec54bf83aeda1e5c6272/factors.csv": "91585511b3f9e9d50f60bd60061369d7cb6944a483c8c8ea5ef99bafa7abaffc",
-    "data/portfolio/snapshots/edcf4ac01f94084fb3c9ec54bf83aeda1e5c6272/universe.csv": "2c7ada7fd34d2954162d504696045173bb04f41b76a87d7dd59b6ab4dda5cab9",
-    "data/portfolio/snapshots/edcf4ac01f94084fb3c9ec54bf83aeda1e5c6272/snapshot_meta.json": "d7c372b78881cbdc8cbb78f767857912e44fe387b6fa48816ecb057a2f29a1f6",
-    "data/portfolio/snapshots/edcf4ac01f94084fb3c9ec54bf83aeda1e5c6272/scenarios.json": "c1d072801f93f7691fb4bb6bedee1a7c97ed571ea3673aa84025997e81d2e75c",
+    "data/portfolio/current.json": "ead0888830092132be2fc6772f59ae5dc69165c63a65502fd56964d691076b7a",
+    "data/portfolio/snapshots/f4947e5fd78687b2ba5055e90fca67928916f095/prices.csv": "be381fac60399ba20a96f709993f42e171799eec9759bf64949dae7ebf858f62",
+    "data/portfolio/snapshots/f4947e5fd78687b2ba5055e90fca67928916f095/factors.csv": "91585511b3f9e9d50f60bd60061369d7cb6944a483c8c8ea5ef99bafa7abaffc",
+    "data/portfolio/snapshots/f4947e5fd78687b2ba5055e90fca67928916f095/universe.csv": "2c7ada7fd34d2954162d504696045173bb04f41b76a87d7dd59b6ab4dda5cab9",
+    "data/portfolio/snapshots/f4947e5fd78687b2ba5055e90fca67928916f095/snapshot_meta.json": "d7c372b78881cbdc8cbb78f767857912e44fe387b6fa48816ecb057a2f29a1f6",
+    "data/portfolio/snapshots/f4947e5fd78687b2ba5055e90fca67928916f095/scenarios.json": "c1d072801f93f7691fb4bb6bedee1a7c97ed571ea3673aa84025997e81d2e75c",
     "data/portfolio-kr/current.json": "4a22d9cec58f9d33baaf40da15aa0ee4ac2999ef563325a80e23490efc9672ab",
     "data/portfolio-kr/snapshots/e124961adf89357118d9ca6a9d81328f28bfd86f/universe.csv": "e6adbdd04f855f21afea48f210e79fcac5c69cf1ee93d65e0de8f51f159827e1",
     "data/portfolio-kr/snapshots/e124961adf89357118d9ca6a9d81328f28bfd86f/prices.csv": "5d9b93be3c90c47cc5ff5544c64f387007a293c0ab32ce262b6c7a6dd094d6e5",
@@ -81,13 +81,13 @@
           "context_sessions": 2279,
           "buckets": 5,
           "latest": {
-            "krxDate": "2026-12-11",
-            "usDate": "2026-12-10",
+            "krxDate": "2026-12-14",
+            "usDate": "2026-12-11",
             "returns": {
-              "EWY": -0.052565,
-              "^SOX": -0.046942
+              "EWY": -0.003778,
+              "^SOX": 0.042398
             },
-            "ewyRange": "le_-3"
+            "ewyRange": "-1_1"
           }
         }
       },
@@ -126,22 +126,22 @@
           },
           "price_as_of": "2026-12-11",
           "risk_as_of": "2026-12-10",
-          "return": 0.00264619596194815,
-          "max_drawdown": -0.16181177623558973,
-          "volatility": 0.2428617508116424,
+          "return": 0.0026461555732404385,
+          "max_drawdown": -0.16181174571281298,
+          "volatility": 0.2428617304391687,
           "errors": {
             "total_return": 0.0,
             "max_drawdown": 0.0,
             "annualized_volatility": 2.7755575615628914e-17,
             "pnl": 0.0,
-            "contribution_sum": 2.7755575615628914e-17,
+            "contribution_sum": 4.163336342344337e-17,
             "risk_share_sum": 1.1102230246251565e-16,
-            "risk_shares": 5.551115123125783e-17,
+            "risk_shares": 0.0,
             "stress_pnl_sum": 0.0,
             "factor_beta_market": 0.0,
-            "factor_beta_rate": 0.0,
+            "factor_beta_rate": 5.421010862427522e-20,
             "factor_beta_volatility": 0.0,
-            "stress_prediction": 3.637978807091713e-12
+            "stress_prediction": 7.275957614183426e-12
           }
         },
         {
@@ -171,22 +171,22 @@
           },
           "price_as_of": "2026-12-11",
           "risk_as_of": "2026-12-10",
-          "return": 0.020074516047627,
-          "max_drawdown": -0.09660735010122545,
-          "volatility": 0.1337091728568369,
+          "return": 0.020074441831916756,
+          "max_drawdown": -0.09660734142103744,
+          "volatility": 0.13370909516401394,
           "errors": {
             "total_return": 0.0,
             "max_drawdown": 0.0,
-            "annualized_volatility": 2.7755575615628914e-17,
+            "annualized_volatility": 0.0,
             "pnl": 0.0,
-            "contribution_sum": 1.8388068845354155e-16,
+            "contribution_sum": 1.1102230246251565e-16,
             "risk_share_sum": 0.0,
             "risk_shares": 0.0,
             "stress_pnl_sum": 0.0,
-            "factor_beta_market": 5.551115123125783e-17,
+            "factor_beta_market": 0.0,
             "factor_beta_rate": 1.0842021724855044e-19,
             "factor_beta_volatility": 0.0,
-            "stress_prediction": 3.637978807091713e-12
+            "stress_prediction": 1.8189894035458565e-12
           }
         },
         {
