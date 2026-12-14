@@ -8,9 +8,9 @@
  ],
  "source": {
   "path": "data/input/overnight_us.csv",
-  "sha256": "7098be5106ece47980f8221f5b5a2223b644cb214c5a918234fc67685cbcde8d",
+  "sha256": "c840df8d3ad6fe44c533ea1b706974dacd130d533b903c55bf48eaacf8205423",
   "provider": "Yahoo Finance adjusted close (yfinance auto_adjust=True)",
-  "retrievedAt": "2026-12-14T03:59:59+00:00",
+  "retrievedAt": "2026-12-14T10:56:35+00:00",
   "lastUsSession": "2026-12-11",
   "nextUsSession": "2026-12-14"
  },
