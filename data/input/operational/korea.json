@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "runId": "20261215T192457Z-15ef27cb",
- "generatedAt": "2026-12-15T19:24:57.311095+00:00",
+ "runId": "20261215T225656Z-405e2f20",
+ "generatedAt": "2026-12-15T22:56:56.529638+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "korea",
@@ -30,7 +30,7 @@
    {
     "name": "Korea_Treasury_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-15T19:25:23.227368+00:00",
+    "retrievedAt": "2026-12-15T22:57:18.976624+00:00",
     "observationDate": "2026-12-15",
     "status": "OBSERVED",
     "reason": null,
@@ -39,7 +39,7 @@
    {
     "name": "Korea_Corporate_AAminus_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-15T19:25:28.837796+00:00",
+    "retrievedAt": "2026-12-15T22:57:23.070429+00:00",
     "observationDate": "2026-12-14",
     "status": "OBSERVED",
     "reason": null,
