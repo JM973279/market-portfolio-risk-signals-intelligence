@@ -1,27 +1,27 @@
 {
  "schema_version": 1,
- "runId": "20261216T040310Z-74b633c9",
- "generatedAt": "2026-12-16T04:03:10.115995+00:00",
+ "runId": "20261216T114104Z-7a7b0f8d",
+ "generatedAt": "2026-12-16T11:41:04.313137+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "us",
  "block": {
-  "status": "CURRENT",
-  "expectedDate": "2026-12-14",
+  "status": "DELAYED",
+  "expectedDate": "2026-12-15",
   "series": [
    {
     "name": "SPY",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-16T04:03:34.486109+00:00",
+    "retrievedAt": "2026-12-16T11:41:19.313026+00:00",
     "observationDate": "2026-12-14",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "7eb1a3d0058dbd3153be9a7498d8af8808b16afc55a116dd1fc830dd1e190ff1"
+    "sha256": "b903da59b81ecb2e8519382eb6ef26e53d1e2a89bc9ab023a465cdb7c8aa722c"
    },
    {
     "name": "VIX",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-16T04:03:34.782274+00:00",
+    "retrievedAt": "2026-12-16T11:41:19.523032+00:00",
     "observationDate": "2026-12-14",
     "status": "OBSERVED",
     "reason": null,
@@ -30,7 +30,7 @@
    {
     "name": "DBAA",
     "provider": "FRED",
-    "retrievedAt": "2026-12-16T04:03:46.496691+00:00",
+    "retrievedAt": "2026-12-16T11:41:31.173962+00:00",
     "observationDate": "2026-12-14",
     "status": "OBSERVED",
     "reason": null,
@@ -39,7 +39,7 @@
    {
     "name": "DGS10",
     "provider": "FRED",
-    "retrievedAt": "2026-12-16T04:03:56.306658+00:00",
+    "retrievedAt": "2026-12-16T11:41:41.117109+00:00",
     "observationDate": "2026-12-14",
     "status": "OBSERVED",
     "reason": null,
@@ -520,14 +520,7 @@
     "recordType": "OPERATIONAL"
    }
   ],
-  "current": {
-   "date": "2026-12-14",
-   "risk": 0.9222555756568909,
-   "msi": 1.3163266146433397,
-   "threshold": 1.292547842937887,
-   "price": null,
-   "recordType": "OPERATIONAL"
-  },
+  "current": null,
   "lastValid": {
    "date": "2026-12-14",
    "risk": 0.9222555756568909,
@@ -536,7 +529,7 @@
    "price": null,
    "recordType": "OPERATIONAL"
   },
-  "reason": null,
+  "reason": "최신 필수 원천 관측 미확인. 과거 재현 추론을 현재 점수로 이월하지 않습니다.",
   "modelSha256": "90c51c245ebe62b58f804098a7a7045b60fb64ef83da72d4c9a049cf8d5eeb0d",
   "trainingCutoff": "2026-09-16",
   "trainingEvidence": "6317행 prefix scaler 근사 일치; cutoff 추정, 정확한 학습 receipt 미보존",
@@ -560,14 +553,14 @@
    "Credit_252D_ZScore"
   ],
   "inferenceSucceeded": true,
-  "publicationDeadline": "2026-12-15T09:00:00+00:00",
+  "publicationDeadline": "2026-12-16T09:00:00+00:00",
   "providerRevision": {
    "cacheEnd": "2026-10-05",
    "channels": {
     "SPY": {
      "overlapDates": 258,
      "scale": 1.0,
-     "maxRelativeDifference": 1.8692776737213206e-07
+     "maxRelativeDifference": 0.0
     },
     "VIX": {
      "overlapDates": 260,
@@ -583,15 +576,6 @@
    "appendedDates": 49
   },
   "availability": [
-   {
-    "date": "2026-09-21",
-    "available": [
-     "SPY",
-     "VIX",
-     "BAA_Treasury_Spread"
-    ],
-    "missing": []
-   },
    {
     "date": "2026-09-22",
     "available": [
@@ -1125,10 +1109,19 @@
      "BAA_Treasury_Spread"
     ],
     "missing": []
+   },
+   {
+    "date": "2026-12-15",
+    "available": [],
+    "missing": [
+     "SPY",
+     "VIX",
+     "BAA_Treasury_Spread"
+    ]
    }
   ],
   "availabilityOrigin": "provider-refresh",
   "historicalParity": true,
-  "inferenceAt": "2026-12-16T04:03:56.796929+00:00"
+  "inferenceAt": "2026-12-16T11:41:41.611672+00:00"
  }
 }
