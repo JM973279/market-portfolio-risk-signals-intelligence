@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "inputs": {
-    "data/input/korea_scores.csv": "3280134fe30bc0efdae55fdec54595c24924262f905f94d76e917aa7c806c468",
+    "data/input/korea_scores.csv": "6cb14ea9886ccdaf9e06ef2328339777ada419948005af518a77824dfbf8dc81",
     "data/input/us_scores.csv": "3d9a5f5d0825ecf826983a2e2625e1e2a08696265ea59842f0cc4564699728ef",
-    "data/input/provenance.json": "5f5fefc3100457c95d1e8800e451c0ee4ca21935bb11b13b12c90f65e892f1f0",
-    "data/input/us_provenance.json": "f87781f7364fbe110b24ab1c50ba71eea2dfce6345d45bb8a9259aef24364d68",
-    "data/input/operational/korea.json": "548c5edc62d999f7ce2d0db637e521d9325a68b71da5f17c5d132fe5a4e4d294",
-    "data/input/operational/us.json": "5374f5b85c6fb0c282143d300fdefef5f1652db970eacb3f9b6070acd74e2ef6",
+    "data/input/provenance.json": "7b696426afb755004824b2e71e4ea642b1532d7feb1ba5298dc4204dbb9399d6",
+    "data/input/us_provenance.json": "f31d2f49a3ce137f2b5018afc47716e7e0445d530f21f5dada55e00ef3e41e05",
+    "data/input/operational/korea.json": "b001b147160f44633a9573004f40ccb867b03f58133e2bc73154318a79e42eb4",
+    "data/input/operational/us.json": "8ef0f3128033eb3a655aa08da6601eca6927a151e16777c97245f612e7bf5b83",
     "data/input/overnight_us.csv": "0868ac3083e7c64a6084ffe572837299062bef9241967651547bf6ac75d004c6",
     "data/input/overnight_provenance.json": "dab31c65a2d3351c7921c6f6b4bd40ee392103dea9a2b2739705ec272529060f",
     "data/calendar/xkrx_sessions.csv": "eb8f7a9efafbac40324213529f0588771cc769507299a2dbd7a51a813d6f21d0",
     "data/events/kospi_2026_events.csv": "5af351498657bd103d242acb950fc2afb6d1ad65daf0f0dbc2d4a7a12e0261f1",
     "reports/event_diagnostics.csv": "a6c4e73e2231d9fb2a809ce332859b36a23a77034e7b718a0d85f780c13900af",
     "frontend/public/data/global-markets.json": "21b2b6fab853da7e078c3194887d2b665717e867b8491ab3ad9e410bcd2d857b",
-    "frontend/public/data/operational-markets.json": "147c87d3be34bf84c7cf29d992524fc308113374ccb49161f88a827582e8d8f0",
-    "frontend/public/data/korea-scenarios.json": "af53d7e34e68ffa3d06a2e0b7f548d84680c50bf3fd3fa4671f2c6d266d59e75",
-    "frontend/public/data/us-scenarios.json": "983c314fe688897d8f56d015f4b275cc9b562c64a784e5287961c8c6e43b2b3e",
+    "frontend/public/data/operational-markets.json": "bdaa55259984bfa632ddc524562f3468bc4f280023a82fee2ea0f70c2466f569",
+    "frontend/public/data/korea-scenarios.json": "9079068c7c08132220c26416a42b7bbf148f0f1d40981c29f61446d1e57d7090",
+    "frontend/public/data/us-scenarios.json": "6b50a44b5dbc6466f4230dbd6c08cc41f62b75a25b2e766e8dc19d5017260f55",
     "frontend/public/data/korea-preopen.json": "fe4527f5d0ccdb463c1fbe45a6578523bd31672017e35ec361ed649689f196ef",
     "market_engine/scenarios/korea_episodes.json": "c26f64421601b5315b5b65c4c5a45ae4a351425a089c3418c4db4a8a4ce74e20",
     "market_engine/scenarios/us_episodes.json": "30e46a475fe11f365040df94e1dfb4839869ead86fa5d301d51f0adafa9f1d25",
@@ -25,12 +25,12 @@
     "data/portfolio/snapshots/5f7701b2d418065df1865588f3619864425d7b07/universe.csv": "2c7ada7fd34d2954162d504696045173bb04f41b76a87d7dd59b6ab4dda5cab9",
     "data/portfolio/snapshots/5f7701b2d418065df1865588f3619864425d7b07/snapshot_meta.json": "0790e0bd000fe43da6951c1a7cacfcf131ba7bf6f15365ea19e67b6d4a98083b",
     "data/portfolio/snapshots/5f7701b2d418065df1865588f3619864425d7b07/scenarios.json": "c1d072801f93f7691fb4bb6bedee1a7c97ed571ea3673aa84025997e81d2e75c",
-    "data/portfolio-kr/current.json": "d4119283efa50e5f067acdc200e6dbf2d5c6c133bc17ee38e7591ce92f5ad827",
-    "data/portfolio-kr/snapshots/b8f2df3ab863c9bad3ff173adceb8f17543c5789/universe.csv": "e6adbdd04f855f21afea48f210e79fcac5c69cf1ee93d65e0de8f51f159827e1",
-    "data/portfolio-kr/snapshots/b8f2df3ab863c9bad3ff173adceb8f17543c5789/prices.csv": "9d6d7223145d95a538d20d803ff92026a6fa71627e45126bd037fd69524ede52",
-    "data/portfolio-kr/snapshots/b8f2df3ab863c9bad3ff173adceb8f17543c5789/factors.csv": "9d7d764dd8a75ff1c1f8b10f33a6f22351e47e9b2ae38ab7788595448ede28bc",
-    "data/portfolio-kr/snapshots/b8f2df3ab863c9bad3ff173adceb8f17543c5789/snapshot_meta.json": "f659675816fdb0fe9ca3c80f54e460fd95d14f69627ba7b6788172cd7c86ca3b",
-    "data/portfolio-kr/snapshots/b8f2df3ab863c9bad3ff173adceb8f17543c5789/scenarios.json": "3bc95d0fa8171bb84ad705b4a27af2b097309f2f60b750c4a004c10cf69ff5dd"
+    "data/portfolio-kr/current.json": "debf89206aabcd440ea203de5deebb0f8239f812406cf9c24f7450dc68575aae",
+    "data/portfolio-kr/snapshots/9ca0821b89442d2d31009836d19ed5fa8ea49713/universe.csv": "e6adbdd04f855f21afea48f210e79fcac5c69cf1ee93d65e0de8f51f159827e1",
+    "data/portfolio-kr/snapshots/9ca0821b89442d2d31009836d19ed5fa8ea49713/prices.csv": "2af03415b4657864259e849569ad7252ce6efbbbb2e931dfee0b80763e72b731",
+    "data/portfolio-kr/snapshots/9ca0821b89442d2d31009836d19ed5fa8ea49713/factors.csv": "c4ec11e7f3c7315777075caf7ea925b7fe7450538c75c5c1f26b3bb227ddf5ca",
+    "data/portfolio-kr/snapshots/9ca0821b89442d2d31009836d19ed5fa8ea49713/snapshot_meta.json": "f9cdc174d6df9dff04af7703f6a5a7b747ef1e6c8abbc5d112ebd789365254ef",
+    "data/portfolio-kr/snapshots/9ca0821b89442d2d31009836d19ed5fa8ea49713/scenarios.json": "3bc95d0fa8171bb84ad705b4a27af2b097309f2f60b750c4a004c10cf69ff5dd"
   },
   "passed": true,
   "scope": "Stored-input arithmetic; portfolio samples; no model inference rerun or provider verification",
@@ -38,8 +38,8 @@
     "scores_and_events": {
       "checked": {
         "korea_scores": {
-          "rows": 2513,
-          "operational_points_compared": 59
+          "rows": 2514,
+          "operational_points_compared": 60
         },
         "us_scores": {
           "rows": 5117,
@@ -218,21 +218,21 @@
             "2026-12-15"
           ],
           "risk_window": {
-            "start": "2023-10-31",
-            "end": "2026-12-14",
+            "start": "2023-11-01",
+            "end": "2026-12-15",
             "observations": 756
           },
           "price_as_of": "2026-12-15",
-          "risk_as_of": "2026-12-14",
-          "return": 0.38211254456683874,
-          "max_drawdown": -0.5210308082294497,
-          "volatility": 0.39279664694017785,
+          "risk_as_of": "2026-12-15",
+          "return": 0.382112593664804,
+          "max_drawdown": -0.5210308211441086,
+          "volatility": 0.3931442861164301,
           "errors": {
             "total_return": 0.0,
             "max_drawdown": 0.0,
-            "annualized_volatility": 0.0,
+            "annualized_volatility": 5.551115123125783e-17,
             "pnl": 0.0,
-            "contribution_sum": 1.1102230246251565e-16,
+            "contribution_sum": 0.0,
             "risk_share_sum": 0.0,
             "risk_shares": 0.0,
             "stress_pnl_sum": 0.0,
@@ -263,28 +263,28 @@
             "2026-12-15"
           ],
           "risk_window": {
-            "start": "2023-10-31",
-            "end": "2026-12-14",
+            "start": "2023-11-01",
+            "end": "2026-12-15",
             "observations": 756
           },
           "price_as_of": "2026-12-15",
-          "risk_as_of": "2026-12-14",
+          "risk_as_of": "2026-12-15",
           "return": 0.17186036995694987,
           "max_drawdown": -0.3644696838884235,
-          "volatility": 0.214691730425952,
+          "volatility": 0.21473101691562907,
           "errors": {
             "total_return": 0.0,
             "max_drawdown": 0.0,
-            "annualized_volatility": 0.0,
+            "annualized_volatility": 2.7755575615628914e-17,
             "pnl": 0.0,
             "contribution_sum": 2.498001805406602e-16,
-            "risk_share_sum": 1.1102230246251565e-16,
-            "risk_shares": 0.0,
+            "risk_share_sum": 0.0,
+            "risk_shares": 1.1102230246251565e-16,
             "stress_pnl_sum": 0.0,
             "factor_beta_market": 0.0,
             "factor_beta_rate": 0.0,
             "factor_beta_volatility": 0.0,
-            "stress_prediction": 3.637978807091713e-12
+            "stress_prediction": 1.8189894035458565e-12
           }
         }
       ],
