@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "runId": "20261218T005526Z-a1008f06",
-  "checkedAt": "2026-12-18T00:55:26.934593+00:00",
+  "runId": "20261218T040819Z-af3712b3",
+  "checkedAt": "2026-12-18T04:08:19.866780+00:00",
   "markets": {
     "korea": {
       "status": "CURRENT",
@@ -11,7 +11,7 @@
         {
           "name": "KOSPI200",
           "provider": "KRX",
-          "retrievedAt": "2026-12-18T00:55:32.308629+00:00",
+          "retrievedAt": "2026-12-18T04:08:25.913895+00:00",
           "observationDate": "2026-12-17",
           "status": "OBSERVED",
           "reason": null,
@@ -20,7 +20,7 @@
         {
           "name": "VKOSPI",
           "provider": "KRX",
-          "retrievedAt": "2026-12-18T00:55:37.555009+00:00",
+          "retrievedAt": "2026-12-18T04:08:30.982911+00:00",
           "observationDate": "2026-12-17",
           "status": "OBSERVED",
           "reason": null,
@@ -29,7 +29,7 @@
         {
           "name": "Korea_Treasury_3Y",
           "provider": "BOK ECOS",
-          "retrievedAt": "2026-12-18T00:55:42.813875+00:00",
+          "retrievedAt": "2026-12-18T04:08:36.361683+00:00",
           "observationDate": "2026-12-17",
           "status": "OBSERVED",
           "reason": null,
@@ -38,7 +38,7 @@
         {
           "name": "Korea_Corporate_AAminus_3Y",
           "provider": "BOK ECOS",
-          "retrievedAt": "2026-12-18T00:55:48.400732+00:00",
+          "retrievedAt": "2026-12-18T04:08:41.648178+00:00",
           "observationDate": "2026-12-17",
           "status": "OBSERVED",
           "reason": null,
@@ -56,16 +56,16 @@
         {
           "name": "SPY",
           "provider": "Yahoo Finance",
-          "retrievedAt": "2026-12-18T00:55:50.136634+00:00",
+          "retrievedAt": "2026-12-18T04:08:43.239321+00:00",
           "observationDate": "2026-12-16",
           "status": "OBSERVED",
           "reason": null,
-          "sha256": "80a37341fa66b8984a05bd28b841929743909d61fd88b147352d8c64c7b00e10"
+          "sha256": "1cd3599d986c4297c3bde4ad415c3921ac6e877de8f0689936965fb9ab73a014"
         },
         {
           "name": "VIX",
           "provider": "Yahoo Finance",
-          "retrievedAt": "2026-12-18T00:55:50.362750+00:00",
+          "retrievedAt": "2026-12-18T04:08:43.457342+00:00",
           "observationDate": "2026-12-16",
           "status": "OBSERVED",
           "reason": null,
@@ -74,7 +74,7 @@
         {
           "name": "DBAA",
           "provider": "FRED",
-          "retrievedAt": "2026-12-18T00:56:00.304545+00:00",
+          "retrievedAt": "2026-12-18T04:08:55.304724+00:00",
           "observationDate": "2026-12-16",
           "status": "OBSERVED",
           "reason": null,
@@ -83,7 +83,7 @@
         {
           "name": "DGS10",
           "provider": "FRED",
-          "retrievedAt": "2026-12-18T00:56:10.190333+00:00",
+          "retrievedAt": "2026-12-18T04:09:05.936062+00:00",
           "observationDate": "2026-12-16",
           "status": "OBSERVED",
           "reason": null,
