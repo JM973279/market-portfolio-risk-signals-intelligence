@@ -47,7 +47,7 @@
   },
   "operational": {
    "path": "frontend/public/data/operational-markets.json",
-   "sha256": "e0138b6fc3569f452a54504c1f7fcdb6abf859ece4242404d89c8cf7bb491437"
+   "sha256": "92d9cc13a08a83a0efca9bc8317bd6fbcf964e34380e7418e7e3dd842c633599"
   }
  },
  "summary": [
