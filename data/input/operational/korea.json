@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "runId": "20261220T040802Z-acfc0931",
- "generatedAt": "2026-12-20T04:08:02.579607+00:00",
+ "runId": "20261220T044414Z-f30e9d3e",
+ "generatedAt": "2026-12-20T04:44:14.756455+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "korea",
@@ -12,7 +12,7 @@
    {
     "name": "KOSPI200",
     "provider": "KRX",
-    "retrievedAt": "2026-12-20T04:08:07.709715+00:00",
+    "retrievedAt": "2026-12-20T04:44:20.689003+00:00",
     "observationDate": "2026-12-18",
     "status": "OBSERVED",
     "reason": null,
@@ -21,7 +21,7 @@
    {
     "name": "VKOSPI",
     "provider": "KRX",
-    "retrievedAt": "2026-12-20T04:08:12.820774+00:00",
+    "retrievedAt": "2026-12-20T04:44:24.318063+00:00",
     "observationDate": "2026-12-18",
     "status": "OBSERVED",
     "reason": null,
@@ -30,7 +30,7 @@
    {
     "name": "Korea_Treasury_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-20T04:08:16.515221+00:00",
+    "retrievedAt": "2026-12-20T04:44:28.067291+00:00",
     "observationDate": "2026-12-18",
     "status": "OBSERVED",
     "reason": null,
@@ -39,7 +39,7 @@
    {
     "name": "Korea_Corporate_AAminus_3Y",
     "provider": "BOK ECOS",
-    "retrievedAt": "2026-12-20T04:08:20.394723+00:00",
+    "retrievedAt": "2026-12-20T04:44:31.961225+00:00",
     "observationDate": "2026-12-17",
     "status": "OBSERVED",
     "reason": null,
