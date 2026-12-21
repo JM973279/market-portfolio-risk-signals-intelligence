@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "runId": "20261221T040814Z-a15a38b3",
-  "checkedAt": "2026-12-21T04:08:14.001749+00:00",
+  "runId": "20261221T051505Z-3c12059f",
+  "checkedAt": "2026-12-21T05:15:05.153883+00:00",
   "markets": {
     "korea": {
       "status": "CURRENT",
@@ -11,7 +11,7 @@
         {
           "name": "KOSPI200",
           "provider": "KRX",
-          "retrievedAt": "2026-12-21T04:08:18.634847+00:00",
+          "retrievedAt": "2026-12-21T05:15:11.410669+00:00",
           "observationDate": "2026-12-18",
           "status": "OBSERVED",
           "reason": null,
@@ -20,7 +20,7 @@
         {
           "name": "VKOSPI",
           "provider": "KRX",
-          "retrievedAt": "2026-12-21T04:08:22.110003+00:00",
+          "retrievedAt": "2026-12-21T05:15:15.560931+00:00",
           "observationDate": "2026-12-18",
           "status": "OBSERVED",
           "reason": null,
@@ -29,7 +29,7 @@
         {
           "name": "Korea_Treasury_3Y",
           "provider": "BOK ECOS",
-          "retrievedAt": "2026-12-21T04:08:25.935168+00:00",
+          "retrievedAt": "2026-12-21T05:15:20.371747+00:00",
           "observationDate": "2026-12-18",
           "status": "OBSERVED",
           "reason": null,
@@ -38,7 +38,7 @@
         {
           "name": "Korea_Corporate_AAminus_3Y",
           "provider": "BOK ECOS",
-          "retrievedAt": "2026-12-21T04:08:30.043531+00:00",
+          "retrievedAt": "2026-12-21T05:15:25.501109+00:00",
           "observationDate": "2026-12-18",
           "status": "OBSERVED",
           "reason": null,
@@ -56,16 +56,16 @@
         {
           "name": "SPY",
           "provider": "Yahoo Finance",
-          "retrievedAt": "2026-12-21T04:08:31.885567+00:00",
+          "retrievedAt": "2026-12-21T05:15:27.392695+00:00",
           "observationDate": "2026-12-18",
           "status": "OBSERVED",
           "reason": null,
-          "sha256": "a457c7e1d90928150de78df7409883aa7e80e5d2d87b5f32b1a0381ed975824f"
+          "sha256": "0993a24e5f5dd574bccc4793cb96c3413aa30ae71502a0626202db9525c38b41"
         },
         {
           "name": "VIX",
           "provider": "Yahoo Finance",
-          "retrievedAt": "2026-12-21T04:08:32.266443+00:00",
+          "retrievedAt": "2026-12-21T05:15:27.670511+00:00",
           "observationDate": "2026-12-18",
           "status": "OBSERVED",
           "reason": null,
