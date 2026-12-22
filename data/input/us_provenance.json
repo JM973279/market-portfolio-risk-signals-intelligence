@@ -6,7 +6,7 @@
   "source_git_ref": "HEAD",
   "source_git_commit": "9bedc79f3dd9b553d3cbb88502e84cae817b9d1d",
   "source_files_modified_locally": false,
-  "imported_at": "2026-12-22T04:08:53+00:00",
+  "imported_at": "2026-12-22T06:32:01+00:00",
   "files": {
     "global_markets": {
       "path": "frontend/public/data/global-markets.json",
@@ -16,10 +16,10 @@
     "operational_markets": {
       "path": "frontend/public/data/operational-markets.json",
       "bytes": 62732,
-      "sha256": "8af4c07b6d52ad2cbfbb9f4338efa28bc0d0df9473bc0efa88ed7885f6dfce5c"
+      "sha256": "845d33840a016f265e5841d6f3ac365218b09aec505f4c1b4490613d2058efa5"
     }
   },
-  "operational_run_id": "20261222T040824Z-ea806a17",
+  "operational_run_id": "20261222T063133Z-3e0cae3b",
   "operational_model_sha256": "90c51c245ebe62b58f804098a7a7045b60fb64ef83da72d4c9a049cf8d5eeb0d",
   "training_cutoff": "2026-09-16",
   "us_expected_date": "2026-12-18",
@@ -38,7 +38,7 @@
   "refresh": {
     "mode": "provider-refresh",
     "v1_commit": "e939dc358c3bca92fee4c318d4bb297fd80debd3",
-    "generated_at": "2026-12-22T04:08:24.651122+00:00",
+    "generated_at": "2026-12-22T06:31:33.953876+00:00",
     "collection_adapter": {
       "path": "_collection_worker.py",
       "sha256": "dd6e5395d8ed180bc1bacc44a5904558a00fd5c8d111071198e10e17d5790335"
@@ -103,7 +103,7 @@
           "SPY": {
             "overlapDates": 258,
             "scale": 1.003260267998866,
-            "maxRelativeDifference": 2.0668526765659047e-07
+            "maxRelativeDifference": 2.3175021007742515e-07
           },
           "VIX": {
             "overlapDates": 260,
