@@ -1,49 +1,49 @@
 {
  "schema_version": 1,
- "runId": "20261218T050115Z-7b13e7ff",
- "generatedAt": "2026-12-18T05:01:15.667083+00:00",
+ "runId": "20261222T014506Z-3a3e89c8",
+ "generatedAt": "2026-12-22T01:45:06.315712+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "us",
  "block": {
   "status": "CURRENT",
-  "expectedDate": "2026-12-16",
+  "expectedDate": "2026-12-18",
   "series": [
    {
     "name": "SPY",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-18T05:01:38.856259+00:00",
-    "observationDate": "2026-12-16",
+    "retrievedAt": "2026-12-22T01:45:26.646907+00:00",
+    "observationDate": "2026-12-18",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "a2c07955e699d5aada2b99bf6edfef512c45573bdd9604aefb8e34c7c0c913d7"
+    "sha256": "c2257fb66dae3c2c8a7bebfe390dd84dde62a348cac5a4ad0da2b01a3b4ece68"
    },
    {
     "name": "VIX",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-18T05:01:39.313238+00:00",
-    "observationDate": "2026-12-16",
+    "retrievedAt": "2026-12-22T01:45:26.855003+00:00",
+    "observationDate": "2026-12-18",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "f2777c6a53da54aec7915f5bf88dd1ba97d9b72c9f371266dcdf1c7acb3dd835"
+    "sha256": "3ca563fee4a0a0178c9370dc9724c63d9fe524ecd9af44f5cb96a96334f96d28"
    },
    {
     "name": "DBAA",
     "provider": "FRED",
-    "retrievedAt": "2026-12-18T05:01:49.596143+00:00",
-    "observationDate": "2026-12-16",
+    "retrievedAt": "2026-12-22T01:45:29.054957+00:00",
+    "observationDate": "2026-12-18",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "b26ffae93a32c500153a44880d4eb05fed2103c7edc6a1aa5a5e1ff949039476"
+    "sha256": "356848ee62e6c09693848a1bdf22bc9042fd0e1157a92403a1f3c2f533125172"
    },
    {
     "name": "DGS10",
     "provider": "FRED",
-    "retrievedAt": "2026-12-18T05:01:59.974752+00:00",
-    "observationDate": "2026-12-16",
+    "retrievedAt": "2026-12-22T01:45:30.709782+00:00",
+    "observationDate": "2026-12-18",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "2e5e12c8c43811444acfae9d90509b58e7f04c0df269373da3649ea5fd95970a"
+    "sha256": "268f1b34caa57b4c7f4192d82507424d11596b7d9879e5d07bdc78a11fff22af"
    }
   ],
   "history": [
@@ -146,7 +146,7 @@
    {
     "date": "2026-10-06",
     "risk": 0.10819675773382187,
-    "msi": -0.9713890447935236,
+    "msi": -0.9713888960507132,
     "threshold": 1.292491275618801,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -154,7 +154,7 @@
    {
     "date": "2026-10-07",
     "risk": 0.11543131619691849,
-    "msi": -0.988098761779686,
+    "msi": -0.9880981561881798,
     "threshold": 1.2924590673487797,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -162,7 +162,7 @@
    {
     "date": "2026-10-08",
     "risk": 0.10144848376512527,
-    "msi": -0.8857448800275112,
+    "msi": -0.8857449481395965,
     "threshold": 1.292426859078758,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -170,7 +170,7 @@
    {
     "date": "2026-10-09",
     "risk": 0.11936238408088684,
-    "msi": -1.1592120063251865,
+    "msi": -1.1592112969871826,
     "threshold": 1.292394650808737,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -178,7 +178,7 @@
    {
     "date": "2026-10-13",
     "risk": 0.1021764874458313,
-    "msi": -1.0176337120950498,
+    "msi": -1.017633161078108,
     "threshold": 1.2923302342686942,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -186,7 +186,7 @@
    {
     "date": "2026-10-14",
     "risk": 0.20631195604801178,
-    "msi": -0.8466215469260977,
+    "msi": -0.8466211810142648,
     "threshold": 1.2922980259986727,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -194,7 +194,7 @@
    {
     "date": "2026-10-15",
     "risk": 0.16906265914440155,
-    "msi": -0.9530322759228972,
+    "msi": -0.9530315834300286,
     "threshold": 1.2922658177286512,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -202,7 +202,7 @@
    {
     "date": "2026-10-16",
     "risk": 0.5260498523712158,
-    "msi": -0.2952771212339566,
+    "msi": -0.2952766878241575,
     "threshold": 1.29223360945863,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -210,7 +210,7 @@
    {
     "date": "2026-10-19",
     "risk": 0.2834768295288086,
-    "msi": -0.4742345917358846,
+    "msi": -0.4742341391351039,
     "threshold": 1.2922014011886085,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -218,7 +218,7 @@
    {
     "date": "2026-10-20",
     "risk": 0.23035675287246704,
-    "msi": -0.5206864847748801,
+    "msi": -0.5206859075891479,
     "threshold": 1.292132800140089,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -226,7 +226,7 @@
    {
     "date": "2026-10-21",
     "risk": 0.23023882508277893,
-    "msi": -0.6304684147834868,
+    "msi": -0.6304679229905764,
     "threshold": 1.2920641990915689,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -234,7 +234,7 @@
    {
     "date": "2026-10-22",
     "risk": 0.360186368227005,
-    "msi": -0.2756824093418624,
+    "msi": -0.2756818314196669,
     "threshold": 1.2919955980430484,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -242,7 +242,7 @@
    {
     "date": "2026-10-23",
     "risk": 0.4396752417087555,
-    "msi": -0.1534046799237824,
+    "msi": -0.153404554288403,
     "threshold": 1.2919269969945288,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -250,7 +250,7 @@
    {
     "date": "2026-10-26",
     "risk": 0.2747419774532318,
-    "msi": -0.3348980559923682,
+    "msi": -0.3348975420959867,
     "threshold": 1.2918583959460088,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -258,7 +258,7 @@
    {
     "date": "2026-10-27",
     "risk": 0.2556341290473938,
-    "msi": -0.5496842535368461,
+    "msi": -0.5496840676059924,
     "threshold": 1.291789794897489,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -266,7 +266,7 @@
    {
     "date": "2026-10-28",
     "risk": 0.2509496212005615,
-    "msi": -0.7211959915649349,
+    "msi": -0.7211958816897601,
     "threshold": 1.291721193848969,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -274,7 +274,7 @@
    {
     "date": "2026-10-29",
     "risk": 0.3045337498188019,
-    "msi": -0.4878432524899214,
+    "msi": -0.4878430891976948,
     "threshold": 1.2916525928004488,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -282,7 +282,7 @@
    {
     "date": "2026-10-30",
     "risk": 0.41263121366500854,
-    "msi": 0.0576330059456331,
+    "msi": 0.0576333530434537,
     "threshold": 1.2915839917519292,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -290,7 +290,7 @@
    {
     "date": "2026-11-02",
     "risk": 0.6574369668960571,
-    "msi": 0.3525397848776215,
+    "msi": 0.3525399160353467,
     "threshold": 1.291515390703409,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -298,7 +298,7 @@
    {
     "date": "2026-11-03",
     "risk": 0.560290515422821,
-    "msi": 0.3838161395734691,
+    "msi": 0.3838164296556064,
     "threshold": 1.291482474087922,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -306,7 +306,7 @@
    {
     "date": "2026-11-04",
     "risk": 0.20895008742809296,
-    "msi": -0.212711382138126,
+    "msi": -0.2127115583380549,
     "threshold": 1.291449557472435,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -314,7 +314,7 @@
    {
     "date": "2026-11-05",
     "risk": 0.9462416172027588,
-    "msi": 1.5205566530371757,
+    "msi": 1.520556162710499,
     "threshold": 1.2914166408569476,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -322,7 +322,7 @@
    {
     "date": "2026-11-06",
     "risk": 0.9454043507575989,
-    "msi": 1.1402544874012082,
+    "msi": 1.1402546854889022,
     "threshold": 1.2919269969945288,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -330,7 +330,7 @@
    {
     "date": "2026-11-09",
     "risk": 0.45309978723526,
-    "msi": 0.2484573772356827,
+    "msi": 0.248457303689226,
     "threshold": 1.2918583959460088,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -338,7 +338,7 @@
    {
     "date": "2026-11-10",
     "risk": 0.4117674231529236,
-    "msi": 0.2326761368585919,
+    "msi": 0.2326756473617679,
     "threshold": 1.291789794897489,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -346,7 +346,7 @@
    {
     "date": "2026-11-12",
     "risk": 0.28269314765930176,
-    "msi": -0.1270142710554022,
+    "msi": -0.1270147083069102,
     "threshold": 1.2916525928004488,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -354,7 +354,7 @@
    {
     "date": "2026-11-13",
     "risk": 0.348148912191391,
-    "msi": -0.0340952811352207,
+    "msi": -0.0340956897439711,
     "threshold": 1.2915839917519292,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -362,7 +362,7 @@
    {
     "date": "2026-11-16",
     "risk": 0.7173001766204834,
-    "msi": 0.4885413951958488,
+    "msi": 0.488541037479667,
     "threshold": 1.291515390703409,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -370,7 +370,7 @@
    {
     "date": "2026-11-17",
     "risk": 0.6985222101211548,
-    "msi": 0.9601111998214158,
+    "msi": 0.960110721708782,
     "threshold": 1.291482474087922,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -378,7 +378,7 @@
    {
     "date": "2026-11-18",
     "risk": 0.6864505410194397,
-    "msi": 0.8910115155517865,
+    "msi": 0.891011133728861,
     "threshold": 1.291449557472435,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -386,7 +386,7 @@
    {
     "date": "2026-11-19",
     "risk": 0.9352673888206482,
-    "msi": 1.6053324542467546,
+    "msi": 1.60533215212887,
     "threshold": 1.2914166408569476,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -394,7 +394,7 @@
    {
     "date": "2026-11-20",
     "risk": 0.9725493788719177,
-    "msi": 2.6673827592722024,
+    "msi": 2.667382796992096,
     "threshold": 1.2919269969945288,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -402,7 +402,7 @@
    {
     "date": "2026-11-23",
     "risk": 0.959465742111206,
-    "msi": 1.2161374873364992,
+    "msi": 1.216137636343501,
     "threshold": 1.2923624425387152,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -410,7 +410,7 @@
    {
     "date": "2026-11-24",
     "risk": 0.9712771773338318,
-    "msi": 1.356069541339628,
+    "msi": 1.3560692598748143,
     "threshold": 1.2923302342686942,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -418,7 +418,7 @@
    {
     "date": "2026-11-25",
     "risk": 0.9712771773338318,
-    "msi": 1.656934204472597,
+    "msi": 1.6569340328195483,
     "threshold": 1.2925965610360162,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -426,7 +426,7 @@
    {
     "date": "2026-11-27",
     "risk": 0.818591833114624,
-    "msi": 0.9113329061560024,
+    "msi": 0.9113330307943428,
     "threshold": 1.292774077236955,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -434,7 +434,7 @@
    {
     "date": "2026-11-30",
     "risk": 0.772838294506073,
-    "msi": 0.7122444720755232,
+    "msi": 0.7122446046982196,
     "threshold": 1.2927705758082115,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -442,7 +442,7 @@
    {
     "date": "2026-12-01",
     "risk": 0.30335143208503723,
-    "msi": 0.1760298377097437,
+    "msi": 0.1760295109858491,
     "threshold": 1.2927670743794684,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -450,7 +450,7 @@
    {
     "date": "2026-12-02",
     "risk": 0.20158368349075317,
-    "msi": 0.026339669295505,
+    "msi": 0.0263396162249188,
     "threshold": 1.292742715330404,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -458,7 +458,7 @@
    {
     "date": "2026-12-03",
     "risk": 0.2060372233390808,
-    "msi": -0.0355105232734986,
+    "msi": -0.0355107496734599,
     "threshold": 1.2927183562813391,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -466,7 +466,7 @@
    {
     "date": "2026-12-04",
     "risk": 0.598237156867981,
-    "msi": 0.6512532924295137,
+    "msi": 0.6512533667331193,
     "threshold": 1.2926939972322744,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -474,7 +474,7 @@
    {
     "date": "2026-12-07",
     "risk": 0.7729672789573669,
-    "msi": 0.4788909119221232,
+    "msi": 0.4788912526461312,
     "threshold": 1.29266963818321,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -482,7 +482,7 @@
    {
     "date": "2026-12-08",
     "risk": 0.6718442440032959,
-    "msi": 0.3055454841431975,
+    "msi": 0.3055454349921069,
     "threshold": 1.2926452791341454,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -490,7 +490,7 @@
    {
     "date": "2026-12-09",
     "risk": 0.5971105694770813,
-    "msi": 0.4686538231740179,
+    "msi": 0.4686535534070441,
     "threshold": 1.292620920085081,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -498,7 +498,7 @@
    {
     "date": "2026-12-10",
     "risk": 0.9103271961212158,
-    "msi": 1.1466449188032437,
+    "msi": 1.1466453304626434,
     "threshold": 1.2925965610360162,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -506,7 +506,7 @@
    {
     "date": "2026-12-11",
     "risk": 0.9135562777519226,
-    "msi": 1.082041175174816,
+    "msi": 1.08204107295837,
     "threshold": 1.2925722019869514,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -514,7 +514,7 @@
    {
     "date": "2026-12-14",
     "risk": 0.9222555756568909,
-    "msi": 1.3163266146433397,
+    "msi": 1.3163266660214576,
     "threshold": 1.292547842937887,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -522,7 +522,7 @@
    {
     "date": "2026-12-15",
     "risk": 0.9212214946746826,
-    "msi": 1.5387013430745042,
+    "msi": 1.5387016426903468,
     "threshold": 1.2927670743794684,
     "price": null,
     "recordType": "OPERATIONAL"
@@ -530,25 +530,41 @@
    {
     "date": "2026-12-16",
     "risk": 0.9031392931938171,
-    "msi": 1.136537640055033,
+    "msi": 1.136537665717663,
     "threshold": 1.2927985872381578,
+    "price": null,
+    "recordType": "OPERATIONAL"
+   },
+   {
+    "date": "2026-12-17",
+    "risk": 0.4057757258415222,
+    "msi": 0.2910060553301227,
+    "threshold": 1.2927950858094144,
+    "price": null,
+    "recordType": "OPERATIONAL"
+   },
+   {
+    "date": "2026-12-18",
+    "risk": 0.13488931953907013,
+    "msi": -0.1843171575669842,
+    "threshold": 1.2927915843806712,
     "price": null,
     "recordType": "OPERATIONAL"
    }
   ],
   "current": {
-   "date": "2026-12-16",
-   "risk": 0.9031392931938171,
-   "msi": 1.136537640055033,
-   "threshold": 1.2927985872381578,
+   "date": "2026-12-18",
+   "risk": 0.13488931953907013,
+   "msi": -0.1843171575669842,
+   "threshold": 1.2927915843806712,
    "price": null,
    "recordType": "OPERATIONAL"
   },
   "lastValid": {
-   "date": "2026-12-16",
-   "risk": 0.9031392931938171,
-   "msi": 1.136537640055033,
-   "threshold": 1.2927985872381578,
+   "date": "2026-12-18",
+   "risk": 0.13488931953907013,
+   "msi": -0.1843171575669842,
+   "threshold": 1.2927915843806712,
    "price": null,
    "recordType": "OPERATIONAL"
   },
@@ -576,14 +592,14 @@
    "Credit_252D_ZScore"
   ],
   "inferenceSucceeded": true,
-  "publicationDeadline": "2026-12-17T09:00:00+00:00",
+  "publicationDeadline": "2026-12-19T09:00:00+00:00",
   "providerRevision": {
    "cacheEnd": "2026-10-05",
    "channels": {
     "SPY": {
      "overlapDates": 258,
-     "scale": 1.0,
-     "maxRelativeDifference": 1.8676930013247548e-07
+     "scale": 1.003260267998866,
+     "maxRelativeDifference": 2.0668526765659047e-07
     },
     "VIX": {
      "overlapDates": 260,
@@ -596,27 +612,9 @@
      "maxRelativeDifference": 2.453531546132943e-16
     }
    },
-   "appendedDates": 51
+   "appendedDates": 53
   },
   "availability": [
-   {
-    "date": "2026-09-23",
-    "available": [
-     "SPY",
-     "VIX",
-     "BAA_Treasury_Spread"
-    ],
-    "missing": []
-   },
-   {
-    "date": "2026-09-24",
-    "available": [
-     "SPY",
-     "VIX",
-     "BAA_Treasury_Spread"
-    ],
-    "missing": []
-   },
    {
     "date": "2026-09-25",
     "available": [
@@ -1141,10 +1139,28 @@
      "BAA_Treasury_Spread"
     ],
     "missing": []
+   },
+   {
+    "date": "2026-12-17",
+    "available": [
+     "SPY",
+     "VIX",
+     "BAA_Treasury_Spread"
+    ],
+    "missing": []
+   },
+   {
+    "date": "2026-12-18",
+    "available": [
+     "SPY",
+     "VIX",
+     "BAA_Treasury_Spread"
+    ],
+    "missing": []
    }
   ],
   "availabilityOrigin": "provider-refresh",
   "historicalParity": true,
-  "inferenceAt": "2026-12-18T05:02:00.649464+00:00"
+  "inferenceAt": "2026-12-22T01:45:31.241601+00:00"
  }
 }
