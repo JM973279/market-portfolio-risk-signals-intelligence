@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "runId": "20261228T055738Z-31b03f86",
- "generatedAt": "2026-12-28T05:57:38.316713+00:00",
+ "runId": "20261229T040819Z-b37f17b1",
+ "generatedAt": "2026-12-29T04:08:19.942529+00:00",
  "mode": "provider-refresh",
  "sourceValuesIncluded": false,
  "market": "us",
@@ -12,16 +12,16 @@
    {
     "name": "SPY",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-28T05:58:00.162761+00:00",
+    "retrievedAt": "2026-12-29T04:08:42.581957+00:00",
     "observationDate": "2026-12-24",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "eed5101e0c4671ac46ba764b5400962dcfc2192fec1dc1a11eb3ae41fb5d7ab2"
+    "sha256": "e683cb235b42f8f48d12db2983584e9bb2ee75feeadf3c31d9b3dc3fffcb3044"
    },
    {
     "name": "VIX",
     "provider": "Yahoo Finance",
-    "retrievedAt": "2026-12-28T05:58:00.383829+00:00",
+    "retrievedAt": "2026-12-29T04:08:42.782058+00:00",
     "observationDate": "2026-12-24",
     "status": "OBSERVED",
     "reason": null,
@@ -30,7 +30,7 @@
    {
     "name": "DBAA",
     "provider": "FRED",
-    "retrievedAt": "2026-12-28T05:58:03.828047+00:00",
+    "retrievedAt": "2026-12-29T04:08:45.077240+00:00",
     "observationDate": "2026-12-23",
     "status": "OBSERVED",
     "reason": null,
@@ -39,11 +39,11 @@
    {
     "name": "DGS10",
     "provider": "FRED",
-    "retrievedAt": "2026-12-28T05:58:07.081605+00:00",
-    "observationDate": "2026-12-22",
+    "retrievedAt": "2026-12-29T04:08:49.086235+00:00",
+    "observationDate": "2026-12-24",
     "status": "OBSERVED",
     "reason": null,
-    "sha256": "98a48a49a628bccb5a6f16204999cbdf8897319bc82702e859a8c6db1c76c060"
+    "sha256": "2f0ad62021c85debc32f98a51856dd4b1ea02f7729b18d631b44fdd4c60115de"
    }
   ],
   "history": [
@@ -566,14 +566,22 @@
     "threshold": 1.2927845815231849,
     "price": null,
     "recordType": "OPERATIONAL"
+   },
+   {
+    "date": "2026-12-23",
+    "risk": 0.06896298378705978,
+    "msi": -0.4733041780211237,
+    "threshold": 1.2927810800944417,
+    "price": null,
+    "recordType": "OPERATIONAL"
    }
   ],
   "current": null,
   "lastValid": {
-   "date": "2026-12-22",
-   "risk": 0.1276223063468933,
-   "msi": -0.6704562716560223,
-   "threshold": 1.2927845815231849,
+   "date": "2026-12-23",
+   "risk": 0.06896298378705978,
+   "msi": -0.4733041780211237,
+   "threshold": 1.2927810800944417,
    "price": null,
    "recordType": "OPERATIONAL"
   },
@@ -608,7 +616,7 @@
     "SPY": {
      "overlapDates": 258,
      "scale": 1.003260267998866,
-     "maxRelativeDifference": 2.3175021007742515e-07
+     "maxRelativeDifference": 2.2274171350117107e-07
     },
     "VIX": {
      "overlapDates": 260,
@@ -1153,11 +1161,10 @@
     "date": "2026-12-23",
     "available": [
      "SPY",
-     "VIX"
-    ],
-    "missing": [
+     "VIX",
      "BAA_Treasury_Spread"
-    ]
+    ],
+    "missing": []
    },
    {
     "date": "2026-12-24",
@@ -1172,6 +1179,6 @@
   ],
   "availabilityOrigin": "provider-refresh",
   "historicalParity": true,
-  "inferenceAt": "2026-12-28T05:58:07.737893+00:00"
+  "inferenceAt": "2026-12-29T04:08:49.756090+00:00"
  }
 }

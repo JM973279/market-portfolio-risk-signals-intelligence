@@ -4,17 +4,16 @@
 
 ## 입력
 
-- 점수: `market-portfolio-risk-intelligence` `main` @ `9bedc79`, 2016-09-13 ~ 2026-12-24 (2,521행)
+- 점수: `market-portfolio-risk-intelligence` `main` @ `9bedc79`, 2016-09-13 ~ 2026-12-28 (2,522행)
   - `frontend/public/data/global-markets.json` sha256 `21b2b6fab853…`
-  - `frontend/public/data/operational-markets.json` sha256 `a86c9e5b0791…`
-  - 기록 유형: walk-forward OOS 2,454행, 동결 모델 운영 추론 1행, 동결 모델 사후 추론 66행 (동결 모델 학습 기준일 2026-09-16)
-  - KOSPI200 가격은 2026-12-24까지만 있습니다.
-  - V1 점수 마지막 관측일: 2026-12-24; 한국 원천 생성: 2026-12-28T03:06:09.939245+00:00
-  - 가격 보충: [Naver Finance KPI200](https://fchart.stock.naver.com/sise.nhn?symbol=KPI200&timeframe=day&count=500&requestType=0), 원응답 sha256 `8e32b51ef1cabfe883d5dc69b73f55e74b40f926a90ab7bfdfd5798e65bd5822`
-  - 동결 가격과 겹치는 442일 대조, 최대 절대 차이 0.000000. 가격은 사건 수익률에만 사용하며 점수·MSI는 바꾸지 않았습니다.
-  - 생성 CSV sha256 `4c2e75c53f1c7168d1a511561b3dfb2e2551fe81d354963b3292740a6fca91b4`
+  - `frontend/public/data/operational-markets.json` sha256 `8acef5dd3fc2…`
+  - 기록 유형: walk-forward OOS 2,454행, 동결 모델 운영 추론 1행, 동결 모델 사후 추론 67행 (동결 모델 학습 기준일 2026-09-16)
+  - KOSPI200 가격은 2026-12-28까지만 있습니다.
+  - V1 점수 마지막 관측일: 2026-12-28; 한국 원천 생성: 2026-12-29T04:08:19.942529+00:00
+  - 가격 보충: [Naver Finance KPI200](https://fchart.stock.naver.com/sise.nhn?symbol=KPI200&timeframe=day&count=500&requestType=0), 원응답 sha256 `964582372e345c87d561614fc7511a4f094b55a543886a0048662615652ec39d`
+  - 동결 가격과 겹치는 441일 대조, 최대 절대 차이 0.000000. 가격은 사건 수익률에만 사용하며 점수·MSI는 바꾸지 않았습니다.
+  - 생성 CSV sha256 `e412505ac3c5cd7a44ae12cb6e6d73ba03da1cbed229abc56a65f832638cf6a8`
   - 최신성 점검일: 2026-12-29 KST; 6시간 게시 여유를 적용한 기대 거래일 2026-12-28
-  - **갱신 지연**: 기대 거래일까지의 점수 또는 가격이 없습니다. 데이터 마지막 관측일 이후를 정상·무경보로 판정하지 않습니다.
   - KRX 거래일 누락: 0일
 - 이벤트: `data/events/kospi_2026_events.csv` (보도 기준 KOSPI 등락, 사후 정리)
 
@@ -59,7 +58,7 @@
 
 ## 뉴스 목록에 없는 급락일 (KOSPI200 -5% 이하)
 
-2026-01-01 이후 가격 데이터(2026-12-24까지)에서 종가 기준 -5% 이하 하락일은 30일이고, 그중 20일은 뉴스 목록에 없습니다. 급락 사례를 뉴스로 고르면 기사화된 날만 남으므로, 진단 대상은 가격 데이터로 고르는 편이 안전합니다.
+2026-01-01 이후 가격 데이터(2026-12-28까지)에서 종가 기준 -5% 이하 하락일은 30일이고, 그중 20일은 뉴스 목록에 없습니다. 급락 사례를 뉴스로 고르면 기사화된 날만 남으므로, 진단 대상은 가격 데이터로 고르는 편이 안전합니다.
 
 | 날짜 | 데이터 KOSPI200 | 전일 위험도 | 직전 10일 최고 | 경보일 | 당일 MSI / 기준 | 판정 |
 |---|---:|---:|---:|---:|---:|---|
