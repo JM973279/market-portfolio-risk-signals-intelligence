@@ -8,11 +8,11 @@
  ],
  "source": {
   "path": "data/input/overnight_us.csv",
-  "sha256": "2a0665a57d4f29e3e4ccf6e173363a5c651650fad98bec42fa962726c803e28d",
+  "sha256": "fb8bbb597c9ef016fda72666227a581a8a9d4bb4d3a7fe61ee4f2107cab639ea",
   "provider": "Yahoo Finance adjusted close (yfinance auto_adjust=True)",
-  "retrievedAt": "2026-12-30T22:31:05+00:00",
-  "lastUsSession": "2026-12-29",
-  "nextUsSession": "2026-12-30"
+  "retrievedAt": "2026-12-31T07:03:58+00:00",
+  "lastUsSession": "2026-12-30",
+  "nextUsSession": "2026-12-31"
  },
  "latest": {
   "krxDate": "2026-12-30",
