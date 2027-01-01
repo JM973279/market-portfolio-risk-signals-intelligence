@@ -13,7 +13,7 @@
   - 가격 보충: [Naver Finance KPI200](https://fchart.stock.naver.com/sise.nhn?symbol=KPI200&timeframe=day&count=500&requestType=0), 원응답 sha256 `f3b80dbdb87ea1be8a549e32ecf089ca3194009a51c9327e9d7d260295519ade`
   - 동결 가격과 겹치는 440일 대조, 최대 절대 차이 0.000000. 가격은 사건 수익률에만 사용하며 점수·MSI는 바꾸지 않았습니다.
   - 생성 CSV sha256 `b14fac15bf717363f8e13ec17784119c929f34b97b2c9552642b944a994a8d97`
-  - 최신성 점검일: 2027-01-01 KST; 6시간 게시 여유를 적용한 기대 거래일 2026-12-30
+  - 최신성 점검일: 2027-01-02 KST; 6시간 게시 여유를 적용한 기대 거래일 2026-12-30
   - KRX 거래일 누락: 0일
 - 이벤트: `data/events/kospi_2026_events.csv` (보도 기준 KOSPI 등락, 사후 정리)
 
